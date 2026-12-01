@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#0b0e14" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <title>Fred again.. × Modern Jazz Studio｜电子音乐与爵士交互学院</title>
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="icon" type="image/svg+xml" href="./icon.svg" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- TOP HARDWARE CONSOLE BAR -->
+    <header class="topbar">
+      <div class="topbar-inner">
+        <div class="brand">
+          <div class="brand-leds" aria-hidden="true">
+            <span style="background:var(--cobalt)"></span>
+            <span style="background:var(--teal)"></span>
+            <span style="background:var(--orange)"></span>
+            <span style="background:var(--violet)"></span>
+          </div>
+          <div>
+            <div class="brand-title">FRED AGAIN.. × JAZZ STUDIO</div>
+            <div class="brand-sub">20-YR PIANIST · INTERACTIVE ACADEMY</div>
+          </div>
+        </div>
+
+        <nav class="nav-tabs" aria-label="主导航">
+          <button class="nav-tab active" data-tab="lesson">📖 今日系统课</button>
+          <button class="nav-tab" data-tab="backing">🎹 伴奏与 12 调练琴台</button>
+          <button class="nav-tab" data-tab="miniapp">🎛️ 和弦·分解·五度圈</button>
+        </nav>
+
+        <div class="top-controls">
+          <canvas id="miniSpectrum" width="156" height="56" title="实时音频频谱"></canvas>
+          <select id="globalPatch" class="ctrl-select" title="全局音色引擎">
+            <option value="pad_sub">Serum Pad + Sub</option>
+            <option value="rhodes">Warm Rhodes EP</option>
+            <option value="serum_pad">Serum 2 Saw Pad</option>
+            <option value="piano">Acoustic Grand</option>
+          </select>
+          <button id="midiBtn" class="ctrl-pill" title="连接实体 USB/蓝牙 MIDI 键盘">🎹 MIDI</button>
+          <button id="themeBtn" class="ctrl-pill" title="切换黑曜石工作室 / 日间暖纸阅读模式">☀️</button>
+        </div>
+      </div>
+    </header>
+
+    <!-- ==================== TAB 1: DAILY SYSTEM MASTERCLASS ==================== -->
+    <main id="tab-lesson" class="view-panel active">
+      <!-- Lesson Selector + Hero -->
+      <section class="card hero-card">
+        <div class="hero-rail"><span></span><span></span><span></span><span></span></div>
+        <div class="hero-top">
+          <div style="font-family:var(--mono);font-size:11.5px;color:#94a3b8;letter-spacing:0.6px;">
+            DAILY STUDIO MONOGRAPH · 每日 14:00 悉尼时间自动更新
+          </div>
+          <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
+            <label for="lessonSelect" style="font-size:12px;color:#cbd5e1;">切换课程档案：</label>
+            <select id="lessonSelect" class="ctrl-select"></select>
+          </div>
+        </div>
+        <h1 id="lessonHeadline">加载中...</h1>
+        <div id="lessonMetaBadges" class="badge-row"></div>
+      </section>
+
+      <!-- Learning Continuity Bridge -->
+      <section id="learningBridge" class="bridge-grid"></section>
+
+      <!-- Part 1: Causal Chain + Spectrum + 4-Angle Master Lenses -->
+      <section class="card">
+        <div class="sec-header">
+          <h2>Part 1｜完整创作因果链 × 四维大师视角</h2>
+          <span class="sec-tag">SYSTEM THINKING &amp; 4-ANGLE LENS</span>
+        </div>
+        <div id="masterMonologue" style="margin-bottom:14px;"></div>
+        <div id="causalChain" class="grid-4"></div>
+        <div id="spectrumBands" class="spectrum-bar"></div>
+        <h3 style="margin:16px 0 10px 0;font-size:14.5px;">四维大师多角度拆解（从手感、听觉、声学到情绪叙事）</h3>
+        <div id="multiAngleLenses" class="grid-2"></div>
+      </section>
+
+      <!-- Part 2: Jazz Harmony + Interactive Piano -->
+      <section class="card">
+        <div class="sec-header cobalt">
+          <h2>Part 2｜20 年钢琴手的爵士和弦升级（点击任意和弦立即发声）</h2>
+          <span class="sec-tag">CLICK TO AUDITION · VOICING &amp; VOICE LEADING</span>
+        </div>
+        <div id="harmonyIntro" style="margin-bottom:12px;"></div>
+        <div id="lessonVoicingGrid" class="grid-2" style="margin-bottom:14px;"></div>
+        <div class="piano-wrap">
+          <div class="piano-legend">
+            <div class="legend-dots">
+              <span><i class="dot" style="background:var(--teal)"></i>独立 Sub 根音</span>
+              <span><i class="dot" style="background:var(--cobalt)"></i>左手 LH</span>
+              <span><i class="dot" style="background:var(--orange)"></i>右手 RH</span>
+              <span><i class="dot" style="background:var(--lime)"></i>当前分解音</span>
+              <span><i class="dot" style="background:var(--violet)"></i>实体 MIDI 实时按键</span>
+            </div>
+            <div style="display:flex;gap:6px;flex-wrap:wrap;">
+              <button class="btn sm primary" id="lessonPlayProgBtn">▶ 连奏今日 4 小节进行</button>
+              <button class="btn sm" id="lessonJumpBackingBtn">🎹 去伴奏台 12 调练琴 →</button>
+            </div>
+          </div>
+          <div id="lessonPiano" class="piano-keys"></div>
+        </div>
+        <div id="pitfallsGrid" class="grid-2" style="margin-top:14px;"></div>
+        <div id="reharmTip" style="margin-top:12px;background:var(--violet-soft);border:1px solid rgba(168,85,247,0.35);border-radius:11px;padding:12px 14px;font-size:13.5px;"></div>
+      </section>
+
+      <!-- Part 3: Textbook + Piano-Synth Analogies + LIVE SERUM 2 PLAYGROUND -->
+      <section class="card">
+        <div class="sec-header teal">
+          <h2>Part 3｜《合成器音乐创作法》精读 × Serum 2 实时发声实验室</h2>
+          <span class="sec-tag">LIVE INTERACTIVE SYNTH ENGINE</span>
+        </div>
+        <div id="synthPrinciple" style="margin-bottom:12px;"></div>
+        <div id="analogyGrid" class="grid-2" style="margin-bottom:14px;"></div>
+
+        <!-- LIVE INTERACTIVE SERUM 2 KNOBS -->
+        <div class="synth-rack" style="margin-bottom:14px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;">
+            <div>
+              <strong style="color:#fdba74;font-size:14px;">🎛️ Serum 2 实时交互试听台（一边拧旋钮，一边按试听感受物理变化）</strong>
+              <div style="font-size:12px;color:#94a3b8;">所有旋钮直接驱动浏览器 Web Audio 锯齿波/滤波/ADSR/混响引擎</div>
+            </div>
+            <div style="display:flex;gap:6px;">
+              <button class="btn sm primary" id="synthTestChordBtn">▶ 试听当前音色 (Bbm9)</button>
+              <button class="btn sm" id="synthResetBtn">↺ 恢复今日推荐配方</button>
+            </div>
+          </div>
+          <div class="knob-grid">
+            <div class="knob-box">
+              <div class="knob-top"><span>Filter Cutoff（低通明暗）</span><span class="knob-val" id="valCutoff">1200 Hz</span></div>
+              <input id="slCutoff" type="range" min="240" max="6500" value="1200" step="20" />
+            </div>
+            <div class="knob-box">
+              <div class="knob-top"><span>Resonance（共振峰）</span><span class="knob-val" id="valRes">2.2 Q</span></div>
+              <input id="slRes" type="range" min="0.5" max="10" value="2.2" step="0.1" />
+            </div>
+            <div class="knob-box">
+              <div class="knob-top"><span>ENV 1 Attack（起音柔化）</span><span class="knob-val" id="valAtk">24 ms</span></div>
+              <input id="slAtk" type="range" min="5" max="280" value="24" step="1" />
+            </div>
+            <div class="knob-box">
+              <div class="knob-top"><span>ENV 1 Release（延音尾巴）</span><span class="knob-val" id="valRel">720 ms</span></div>
+              <input id="slRel" type="range" min="120" max="2000" value="720" step="20" />
+            </div>
+            <div class="knob-box">
+              <div class="knob-top"><span>Unison Detune（锯齿失谐）</span><span class="knob-val" id="valDetune">14 ct</span></div>
+              <input id="slDetune" type="range" min="0" max="35" value="14" step="1" />
+            </div>
+            <div class="knob-box">
+              <div class="knob-top"><span>Valhalla Reverb（空间混响）</span><span class="knob-val" id="valVerb">34%</span></div>
+              <input id="slVerb" type="range" min="0" max="80" value="34" step="1" />
+            </div>
+          </div>
+        </div>
+
+        <div class="table-wrap" style="margin-bottom:14px;">
+          <table class="studio-table">
+            <thead>
+              <tr><th>Serum 2 模块</th><th>参数项</th><th>精确设定 / 路由</th><th>声学物理逻辑</th></tr>
+            </thead>
+            <tbody id="serumTableBody"></tbody>
+          </table>
+        </div>
+        <h3 style="margin:0 0 8px 0;font-size:14px;">🧰 你电脑中已安装的真实 VST3 协同叠层方案</h3>
+        <div id="vstLayerGrid" class="grid-2"></div>
+      </section>
+
+      <!-- Part 4: Ableton Workflow + LIVE PLAYABLE A/B EAR EXPERIMENTS -->
+      <section class="card">
+        <div class="sec-header violet">
+          <h2>Part 4｜Ableton Live 编排工作流 × 实时 A/B 听力对比实验</h2>
+          <span class="sec-tag">ENERGY ARC &amp; LIVE A/B EAR LAB</span>
+        </div>
+        <div id="energyArcGrid" class="grid-4" style="margin-bottom:14px;"></div>
+        <div id="abletonSteps" style="display:flex;flex-direction:column;gap:8px;margin-bottom:14px;"></div>
+
+        <h3 style="margin:0 0 10px 0;font-size:14.5px;">🎧 实时可播放 A/B 对比听觉实验（先听“错”，再听“对”，永久练出大师耳朵）</h3>
+        <div id="abExperimentsGrid" class="grid-2" style="margin-bottom:12px;"></div>
+        <div id="mixTipBox" style="background:var(--teal-soft);border:1px solid rgba(20,184,166,0.35);border-radius:11px;padding:12px 14px;font-size:13.5px;"></div>
+      </section>
+
+      <!-- Part 5: Closed-Loop Practice, Checklist, Quiz & 30-Day Roadmap -->
+      <section class="card">
+        <div class="sec-header">
+          <h2>Part 5｜闭环刻意练习、本机打卡清单与 30 天课表总览</h2>
+          <span class="sec-tag">DELIBERATE PRACTICE &amp; PROGRESS</span>
+        </div>
+        <div id="practiceBlocksGrid" class="grid-2" style="margin-bottom:14px;"></div>
+        <h3 style="margin:0 0 8px 0;font-size:14.5px;">✅ 今日实操打卡（自动保存在浏览器）</h3>
+        <div id="checklistGrid" class="grid-2" style="margin-bottom:14px;"></div>
+        <div id="quizBox" style="background:var(--cobalt-soft);border:1px solid rgba(59,130,246,0.35);border-radius:11px;padding:12px 14px;margin-bottom:12px;font-size:13.5px;"></div>
+        <div id="nextPreviewBox" style="background:var(--bg-soft);border:1px solid var(--border-strong);border-left:4px solid var(--orange);border-radius:10px;padding:12px 14px;font-size:13.5px;"></div>
+      </section>
+    </main>
+
+    <!-- ==================== TAB 2: IREAL-STYLE BACKING & 12-KEY TRAINER ==================== -->
+    <main id="tab-backing" class="view-panel">
+      <section class="card">
+        <div class="sec-header">
+          <h2>🎹 iReal 风格多轨伴奏 × 12 调自动转调 × Web MIDI 传感练琴台</h2>
+          <span class="sec-tag">LIVE BACKING &amp; MIDI SENSING</span>
+        </div>
+
+        <!-- Transport & Style Bar -->
+        <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;background:var(--bg-soft);border:1px solid var(--border);border-radius:12px;padding:12px;">
+          <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
+            <button id="backingPlayBtn" class="btn primary">▶ 开始伴奏</button>
+            <button id="backingStopBtn" class="btn">■ 停止</button>
+            <select id="backingProgSelect" class="ctrl-select"></select>
+            <select id="backingStyleSelect" class="ctrl-select">
+              <option value="ukg">Fred UKG (2-Step 摇摆)</option>
+              <option value="swing">Jazz Swing (爵士摇摆 + Walking)</option>
+              <option value="lofi">Neo-Soul Lo-Fi (深夜微拖拍)</option>
+              <option value="house">Deep House (四四拍侧链)</option>
+            </select>
+          </div>
+          <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;">
+            <label style="font-size:12.5px;font-weight:700;">BPM: <span id="backingBpmVal" style="font-family:var(--mono);color:var(--orange);">132</span></label>
+            <input id="backingBpmSlider" type="range" min="70" max="155" value="132" style="width:110px;accent-color:var(--orange);" />
+            <label class="ctrl-pill" style="cursor:pointer;">
+              <input id="cycleFourthsToggle" type="checkbox" style="accent-color:var(--violet);" />
+              <span>🔄 四度圈自动 12 调循环</span>
+            </label>
+          </div>
+        </div>
+
+        <!-- Instant 12-Key Transposition Strip -->
+        <div style="margin-top:12px;">
+          <div style="font-size:12px;font-weight:700;color:var(--text-muted);margin-bottom:6px;">
+            一键 12 调实时移调（当前调性：<strong id="backingCurrentKey" style="color:var(--orange);font-size:14px;">Ab</strong> · 点击瞬间转调所有和弦、键位与伴奏）
+          </div>
+          <div id="backingKeyStrip" class="chip-grid"></div>
+        </div>
+
+        <!-- 4-Bar Live Scrolling Chord Chart -->
+        <div id="backingChartGrid" class="chart-grid"></div>
+
+        <!-- Interactive Backing Piano + MIDI Live Match Banner -->
+        <div class="piano-wrap">
+          <div class="piano-legend">
+            <div class="legend-dots">
+              <span><i class="dot" style="background:var(--teal)"></i>Sub Bass</span>
+              <span><i class="dot" style="background:var(--cobalt)"></i>目标左手 Rootless</span>
+              <span><i class="dot" style="background:var(--orange)"></i>目标右手延伸音</span>
+              <span><i class="dot" style="background:var(--violet)"></i>你的 MIDI 实时按键</span>
+            </div>
+            <div id="backingChordReadout" style="font-family:var(--mono);font-weight:800;color:var(--orange);"></div>
+          </div>
+          <div id="backingPiano" class="piano-keys"></div>
+        </div>
+
+        <!-- Web MIDI Real-Time Sensing Evaluation -->
+        <div class="midi-banner">
+          <div>
+            <div style="font-weight:800;font-size:13.5px;" id="midiStatusText">🎹 Web MIDI 传感待机 · 点击顶部 MIDI 按钮连接你的实体键盘</div>
+            <div style="font-size:12px;color:var(--text-muted);" id="midiActiveNotesText">把下方 Chords 推子静音，只留 Sub Bass + 鼓组，即可用实体键盘实时跟着练 12 调 Rootless！</div>
+          </div>
+          <div id="midiAccuracyBadge" style="font-family:var(--mono);font-size:18px;font-weight:800;color:var(--violet);">--%</div>
+        </div>
+
+        <!-- 4-Track Independent Backing Mixer (Mute Chords to Practice!) -->
+        <div class="mixer-strip">
+          <div class="fader-box">
+            <div class="fader-head"><span>🎹 Chords 和弦</span><button class="btn sm" data-mute="chords">静音练手</button></div>
+            <input type="range" min="0" max="100" value="78" data-gain="chords" />
+          </div>
+          <div class="fader-box">
+            <div class="fader-head"><span>🔊 Mono Sub</span><button class="btn sm" data-mute="sub">静音</button></div>
+            <input type="range" min="0" max="100" value="85" data-gain="sub" />
+          </div>
+          <div class="fader-box">
+            <div class="fader-head"><span>🥁 Drums 鼓组</span><button class="btn sm" data-mute="drums">静音</button></div>
+            <input type="range" min="0" max="100" value="72" data-gain="drums" />
+          </div>
+          <div class="fader-box">
+            <div class="fader-head"><span>⏱️ 节拍器 Click</span><button class="btn sm" data-mute="click">开启</button></div>
+            <input type="range" min="0" max="100" value="35" data-gain="click" />
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ==================== TAB 3: CHORD · ARPEGGIO · CIRCLE OF FIFTHS MINI-APP ==================== -->
+    <main id="tab-miniapp" class="view-panel">
+      <section class="card">
+        <div class="sec-header teal">
+          <h2>🎛️ 内置互动小程序：和弦声音 × 分解和弦 × 12 调五度圈</h2>
+          <span class="sec-tag">CHORD · ARPEGGIO · 12-KEY EXPLORER</span>
+        </div>
+
+        <div class="miniapp-grid">
+          <!-- Left: Interactive Circle of Fifths -->
+          <div class="cof-wrap" style="background:var(--bg-soft);border:1px solid var(--border);border-radius:12px;padding:14px;">
+            <div style="font-weight:800;font-size:14px;margin-bottom:4px;">交互式五度圈（点选任意调性）</div>
+            <div id="cofMoodText" style="font-size:12px;color:var(--text-muted);text-align:center;margin-bottom:8px;">Ab Major / Fm · Fred again.. 招牌暖悲调</div>
+            <svg id="cofSvg" class="cof-svg" viewBox="0 0 320 320"></svg>
+            <div style="width:100%;margin-top:10px;border-top:1px solid var(--border);padding-top:10px;">
+              <div style="font-size:12px;font-weight:800;margin-bottom:6px;">该调核心音阶（点击试听上行音阶）：</div>
+              <div id="scaleBtnRow" class="chip-grid"></div>
+              <div id="scaleInfoText" style="font-size:12px;color:var(--text-muted);margin-top:6px;"></div>
+            </div>
+          </div>
+
+          <!-- Right: Chord Sound + Voicing + Arpeggio Engine -->
+          <div>
+            <!-- Diatonic Family of Current Key -->
+            <div style="background:var(--bg-soft);border:1px solid var(--border);border-radius:12px;padding:12px 14px;margin-bottom:12px;">
+              <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px;">
+                <strong style="font-size:13.5px;">① 当前调性（<span id="diaKeyLabel" style="color:var(--orange);">Ab</span> 大调）顺阶爵士九/十一和弦家族（点击即听）：</strong>
+                <button id="playScaleBtn" class="btn sm teal">▶ 听音阶</button>
+              </div>
+              <div id="diatonicGrid" class="diatonic-grid"></div>
+            </div>
+
+            <!-- Custom Chord + Voicing Selector -->
+            <div style="background:var(--bg-soft);border:1px solid var(--border);border-radius:12px;padding:12px 14px;margin-bottom:12px;">
+              <div style="font-size:12.5px;font-weight:800;margin-bottom:6px;">② 自由搭配：根音 × 16 种爵士/电子和弦 × 6 种 Voicing 排法</div>
+              <div id="miniRootStrip" class="chip-grid" style="margin-bottom:8px;"></div>
+              <div id="miniTypeStrip" class="chip-grid" style="margin-bottom:8px;"></div>
+              <div id="miniVoicingStrip" class="chip-grid"></div>
+            </div>
+
+            <!-- Arpeggio / Broken Chord Control Panel -->
+            <div style="background:var(--bg-soft);border:1px solid var(--border);border-radius:12px;padding:12px 14px;">
+              <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:8px;">
+                <div>
+                  <strong id="miniChordTitle" style="font-size:19px;color:var(--orange);">Abmaj9</strong>
+                  <span id="miniChordMood" style="font-size:12px;color:var(--text-muted);margin-left:8px;"></span>
+                </div>
+                <div style="display:flex;gap:6px;flex-wrap:wrap;">
+                  <button id="miniPlayBlockBtn" class="btn sm primary">▶ 柱式和弦</button>
+                  <button id="miniPlayArpBtn" class="btn sm teal">🌊 播放分解和弦</button>
+                  <button id="miniLoopArpBtn" class="btn sm violet">🔁 循环分解练习</button>
+                  <button id="miniStopArpBtn" class="btn sm">■ 停</button>
+                </div>
+              </div>
+
+              <div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;margin-bottom:8px;">
+                <div id="arpPatternStrip" class="chip-grid">
+                  <button class="chip-btn active-teal" data-arp="up">上行分解 Up</button>
+                  <button class="chip-btn" data-arp="down">下行分解 Down</button>
+                  <button class="chip-btn" data-arp="updown">往返 Up-Down</button>
+                  <button class="chip-btn" data-arp="jazz3579">爵士 3-5-7-9</button>
+                  <button class="chip-btn" data-arp="strum">钢琴微滚奏 Strum</button>
+                </div>
+                <div style="display:flex;align-items:center;gap:8px;font-size:12px;font-weight:700;">
+                  <span>分解速度 <span id="arpBpmVal" style="font-family:var(--mono);color:var(--teal);">112</span></span>
+                  <input id="arpBpmSlider" type="range" min="60" max="160" value="112" style="width:90px;accent-color:var(--teal);" />
+                </div>
+              </div>
+
+              <div id="miniVoicingMeta" style="font-family:var(--mono);font-size:12px;color:var(--text-muted);"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Mini-App Live Touch Piano -->
+        <div class="piano-wrap" style="margin-top:14px;">
+          <div class="piano-legend">
+            <div class="legend-dots">
+              <span><i class="dot" style="background:var(--teal)"></i>Sub 根音</span>
+              <span><i class="dot" style="background:var(--cobalt)"></i>左手 LH</span>
+              <span><i class="dot" style="background:var(--orange)"></i>右手 RH</span>
+              <span><i class="dot" style="background:var(--lime)"></i>当前分解音高</span>
+              <span><i class="dot" style="background:var(--violet)"></i>实体 MIDI 按键</span>
+            </div>
+            <span style="font-size:11.5px;">支持电脑鼠标点击 / 手机直接触屏弹奏</span>
+          </div>
+          <div id="miniappPiano" class="piano-keys"></div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- MOBILE BOTTOM NAVIGATION -->
+  <nav class="mobile-nav" aria-label="手机导航">
+    <div class="mobile-nav-inner">
+      <button class="mob-btn active" data-tab="lesson">📖 今日课</button>
+      <button class="mob-btn" data-tab="backing">🎹 12调伴奏</button>
+      <button class="mob-btn" data-tab="miniapp">🎛️ 和弦·分解</button>
+    </div>
+  </nav>
+
+  <!-- Data & Engines -->
+  <script src="./data/studio-data.js"></script>
+  <script src="./js/music-theory.js"></script>
+  <script src="./js/audio-engine.js"></script>
+  <script src="./js/midi-sensor.js"></script>
+  <script src="./js/app.js"></script>
+</body>
+</html>

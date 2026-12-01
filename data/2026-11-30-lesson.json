@@ -1,0 +1,287 @@
+{
+  "meta": {
+    "local_date": "2026-11-30",
+    "day_code": "D02",
+    "next_day_code": "D03",
+    "day_num": 2,
+    "module_name": "模块一：钢琴思维重构 × 爵士基础 Voicing × 合成器底层物理",
+    "headline": "【Day 02】从密集声部到立体呼吸：Drop 2 开放和声 × 双滤波器泛音雕塑",
+    "key_bpm": "C Minor / Eb Major · 128 BPM",
+    "duration": "75 分钟",
+    "book_ref": "《合成器音乐创作法》PART 1 技法 09–13（LPF/HPF/BPF、斜率 Slope、Resonance、Keytrack、Filter Env）&《电子音乐创作法》CH1",
+    "gear_used": "Ableton Live · Serum 2 · FabFilter Volcano 3 · Rhodes Anthology · FabFilter Pro-Q 3 · ShaperBox 3 · ValhallaVintageVerb"
+  },
+  "learning_bridge": {
+    "prev": "D01：剥离左手根音建立 Rootless A/B 紧凑声部，完成 140Hz 低频清场与 Serum 2 振幅 ADSR 塑形。",
+    "today": "把昨日密集 Rootless 展开为跨双手 Drop 2 开放声部，并用 Serum 2 双滤波器（MG Low 18 + High 12）+ Filter Env + Keytrack 雕刻呼吸空间。",
+    "next": "D03：极简 3 音 Shell Voicing 叠高音张力（9/11/13），结合 LFO 微漂移与 BABY Audio TAIP 模拟磁带温度。"
+  },
+  "fred_vibe": {
+    "core_thesis": "和声的宽度决定了滤波器的呼吸空间——当密集群音被 Drop 2 拆成纯四度与纯五度，滤波器扫频才不再是刺耳噪音，而是像伦敦深夜肺部呼吸般起伏的光影。",
+    "master_monologue": "昨天我们迈出了从独奏钢琴手到电子制作人的第一步：拆掉左手根音、让位给 Sub Bass。但你很快会发现一个新痛点——紧凑型 Rootless 虽然干净，四个音挤在一个八度内，一旦套上滤波器共振或推开混响，中频立刻像塞满棉花的房间一样闷挤。今天我们在 C Minor / Eb Major（128 BPM）下，用同一条「和声拆手 → 频谱分层 → 合成塑形 → 律动爆发」主线，把昨日的 `ii9–V13–Imaj9–vi9`（Fm9 → Bb13 → Ebmaj9 → Cm9）进行 **Drop 2 立体拆骨**：把次高音降八度交给左手、留出巨幅纯四/纯五度声学气孔，再配合《合成器音乐创作法》技法 09–13 的双滤波器串联、Filter Envelope 扫频与 Keytrack 键盘追踪，用 Ableton 平行滤波宏旋钮把一段 8 小节循环推向 Fred again.. 式“像在雾夜中缓缓睁眼”的宽广情绪现场。"
+  },
+  "system_map": {
+    "causal_chain": [
+      {"step": "STEP 01 · 和声展开", "title": "Drop 2 跨手拆骨", "desc": "次高音降八度，拉开 P4/P5 呼吸间距", "color": "cobalt"},
+      {"step": "STEP 02 · 泛音雕塑", "title": "双滤波器串联窗户", "desc": "HPF 135Hz + LPF 480Hz 精准开窗", "color": "teal"},
+      {"step": "STEP 03 · 动态呼吸", "title": "Filter Env × Keytrack", "desc": "泛音随触键绽放并按音高自动平衡", "color": "orange"},
+      {"step": "STEP 04 · 平行现场", "title": "Volcano 3 宏旋钮弧线", "desc": "128 BPM 平行干湿滤波驱动 8 小节爆发", "color": "violet"}
+    ],
+    "spectrum_bands": [
+      {"range": "35–120 Hz", "owner": "Kick + Mono Sub Bass", "role": "128 BPM 四拍地基（和弦全员让位）", "color": "cobalt", "pct": 22},
+      {"range": "135–420 Hz", "owner": "Drop 2 左手锚音 (D3–Ab3)", "role": "Filter 2 高通安全守门，温暖低中频骨架", "color": "teal", "pct": 26},
+      {"range": "420Hz–2.8kHz", "owner": "Drop 2 右手 + Filter 共振峰", "role": "ENV 2 呼吸主战场与 Keytrack 亮度平衡", "color": "orange", "pct": 28},
+      {"range": "2.8kHz–14kHz", "owner": "Volcano 3 平行湿声 + 空气", "role": "Dry/Wet 平行滤波光晕与空间混响尾音", "color": "violet", "pct": 24}
+    ]
+  },
+  "multi_angle_lenses": [
+    {
+      "angle": "🎹 钢琴体感视角",
+      "subtitle": "OPEN DROP-2 GEOMETRY",
+      "insight": "告别单手挤四个键！今日每只手只弹 **2 个音**（LH 负责稳定宽音程底座，RH 负责上方纯五/纯四度光束）。从 `Ebmaj9` 到 `Cm9` 左手 `D3-G3` 纹丝不动，手指张力瞬间化为松弛的呼吸。"
+    },
+    {
+      "angle": "🎼 爵士和声视角",
+      "subtitle": "DROP 2 VOICE LEADING",
+      "insight": "Drop 2 法则极简单：取昨日密集 Rootless 四音中**从上数第 2 个音降一个八度**。结果却惊人：`Fm9→Bb13` 仅降 `Eb3→D3` 一个半音，同时把原本相邻的二度冲突拉成极通透的十度外框。"
+    },
+    {
+      "angle": "🔬 声学物理视角",
+      "subtitle": "DUAL FILTER & KEYTRACK",
+      "insight": "对应《合成器音乐创作法》技法 09–13：用 `HPF 135Hz` 与 `LPF 480Hz` 组成物理“带通声学窗”；18dB 斜率配 22% 共振在截频点点亮丝滑光泽，再用 `Keytrack 45%` 防止高音区发闷、低音区过亮。"
+    },
+    {
+      "angle": "🎚️ 情绪制作视角",
+      "subtitle": "PARALLEL FILTER MACRO",
+      "insight": "Fred 的现场魔力从不直接把整轨切光，而是用 Ableton `Audio Effect Rack` 做**平行滤波**：Chain A 死守温暖干声底座，Chain B 挂载 `FabFilter Volcano 3` 随 Macro 1 扫出如潮水涌来的立体泛音。"
+    }
+  ],
+  "harmony": {
+    "topic": "将昨日密集 Rootless 四音重构为 Drop 2 跨手开放声部，在 C Minor / Eb Major 完成 Fm9 → Bb13 → Ebmaj9 → Cm9 极简声部导进",
+    "progression_summary": "Fm9 → Bb13 → Ebmaj9 → Cm9 (C Minor / Eb Major)",
+    "piano_to_electronic_shift": "在原声钢琴上，密集群音靠琴弦自然空气消散；但在高密度电子锯齿波里，相邻大二度/小二度会产生强烈的**互调拍频（Beating）**。Drop 2 把密集的“第二高音”下沉一八度后，声部之间突然有了 5 到 7 个半音的物理留白——这正是滤波器加 Resonance 共振后依然保持晶莹剔透的秘密。",
+    "reharm_tip": "12 调转化只需记住一个动作：**先在右手摆出熟悉的 Rootless 四音，再把无名指/食指那颗“次高音”移给左手大拇指下方八度**。练熟 Eb 调后，立刻向后退回昨日的 Ab 调（`Bbm9-Eb13-Abmaj9-Fm9`）以及向前推进至 G 小调（`Cm9-F13-Bbmaj9-Gm9`），体会相同手型在不同音区对滤波器 Keytrack 的响应差异。"
+  },
+  "chord_voicings": [
+    {
+      "chord": "Fm9 (Drop 2)",
+      "function": "ii9",
+      "sub_root": "F1",
+      "vl_badge": "① 密集次高音 Eb4 下沉八度",
+      "lh": ["Eb3", "Ab3"],
+      "rh": ["C4", "G4"],
+      "intervals": "LH: b7-b3 | RH: 5-9",
+      "voice_leading": "由 `Ab3-C4-Eb4-G4` 拆出：把次高音 `Eb4` 降至 `Eb3`。P4+M3+P5 的黄金对称间距，让每个泛音都有呼吸孔。"
+    },
+    {
+      "chord": "Bb13 (Drop 2)",
+      "function": "V13",
+      "sub_root": "Bb1",
+      "vl_badge": "② 仅降 1 指（Eb3→D3）",
+      "lh": ["D3", "Ab3"],
+      "rh": ["C4", "G4"],
+      "intervals": "LH: 3-b7 | RH: 9-13",
+      "voice_leading": "`Ab3·C4·G4` 三音全部锁死不动！左手仅将 `Eb3` 半音下滑至 `D3` 形成三全音张力底座，右手丝毫不用换位。"
+    },
+    {
+      "chord": "Ebmaj9 (Drop 2)",
+      "function": "Imaj9",
+      "sub_root": "Eb1",
+      "vl_badge": "③ D3 锚定·平滑下行",
+      "lh": ["D3", "G3"],
+      "rh": ["Bb3", "F4"],
+      "intervals": "LH: 7-3 | RH: 5-9",
+      "voice_leading": "左手小指 `D3` 成为静止锚点，其余三声部同步柔顺下行半音/全音落入大九和弦，展开广阔如天鹅绒的立体声面。"
+    },
+    {
+      "chord": "Cm9 (Drop 2)",
+      "function": "vi9",
+      "sub_root": "C1",
+      "vl_badge": "④ 左手零移动·顶音落 Eb4",
+      "lh": ["D3", "G3"],
+      "rh": ["Bb3", "Eb4"],
+      "intervals": "LH: 9-5 | RH: b7-b3",
+      "voice_leading": "左手 `D3-G3` 与 `Bb3` 全锁死，仅顶音 `F4→Eb4` 叹息般落入小三度，同时 Sub 滑向 `C1`，情绪瞬间沉入午夜。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "mistake": "弹 Drop 2 时不自觉把左手降到 C2–G2，甚至用大指去补和弦根音",
+      "fix": "记住今日所有和弦最低音严禁低于 `D3`（146.8 Hz）！一旦降到 `D2`（73 Hz），Drop 2 拉开的纯五度反而会撞碎 Sub Bass 的能量中心。"
+    },
+    {
+      "mistake": "调滤波器时只拧 Cutoff 却忘了开 Keytrack，导致上行旋律/高音九度突然变哑",
+      "fix": "固定 `480 Hz` 低通不加 Keytrack 时，`G4`（392 Hz）的二次泛音已遭腰斩！务必在 Serum 2 打开 `Keytrack 45%`，让琴键越往右走、滤波器大门越同步开启。"
+    }
+  ],
+  "synth_diagram": {
+    "patch_name": "Fred Breathing Drop2 Pad（双滤波串联构建）",
+    "signal_nodes": [
+      {"name": "OSC A", "detail": "Saw · Unison 5", "sub": "Detune 0.12 · 62%"},
+      {"name": "OSC B", "detail": "Pulse PW 38%", "sub": "Oct 0 · Fine +5ct"},
+      {"name": "FILTER 1+2", "detail": "MG Low 18 → Hi 12", "sub": "Cutoff 480 · HPF 135"},
+      {"name": "FX + MACRO", "detail": "Chorus + Volcano 3", "sub": "平行 Dry/Wet 呼吸链"}
+    ],
+    "mod_routes": [
+      {"src": "ENV 2 (Flt)", "dst": "Filter 1 Cutoff", "amt": "+42%（A85ms→D900ms 模拟肺部深呼吸）"},
+      {"src": "Keytrack", "dst": "Filter 1 Cutoff", "amt": "+45%（音高越高窗口越大，平衡高音亮度）"},
+      {"src": "Velocity", "dst": "ENV 2 Depth + Res", "amt": "+25%（重弹时泛音峰值微微鸣响）"},
+      {"src": "Macro 1", "dst": "Flt1 Cut + Volcano", "amt": "控制 8 小节从午夜低吟到破晓爆发"}
+    ],
+    "amp_env": {"a": 18, "d": 540, "s": 78, "r": 680},
+    "flt_env": {"a": 85, "d": 900, "s": 24, "r": 620},
+    "filter_curve": {"cutoff_hz": "480 Hz", "slope": "MG Low 18 + High 12", "res": "22%", "hpf_hz": "135 Hz"}
+  },
+  "synth_lab": {
+    "book_principle": "《合成器音乐创作法》PART 1 技法 09–13 揭示了减法合成的真正灵魂：**振荡器只是未雕琢的大理石，滤波器才是雕刻刀**。Slope（斜率 12/18/24 dB/oct）决定了切掉泛音的坡度温柔还是凌厉；Resonance（共振）在截频点局部放大泛音，像给声波戴上一圈发光边缘；Keytrack 让滤波器听懂钢琴音域高低；而 Filter Envelope 则给静态频谱注入时间上的生命脉搏。",
+    "patch_goal": "利用 Serum 2 双滤波器串联（Filter 1 低通塑形 + Filter 2 高通安全清场），结合慢起音 Filter Envelope 与 Keytrack，让跨双手 Drop 2 和弦拥有“像声学空间在呼吸”的动态泛音。",
+    "piano_synth_analogies": [
+      {"piano": "三角钢琴开合琴盖", "synth": "LPF Cutoff + Slope", "meaning": "18dB/oct 像厚实木质琴盖：480Hz 是半合琴盖的私密暖意，推高如全开琴盖的辉煌"},
+      {"piano": "琴体共鸣板共振峰", "synth": "Filter Resonance (22%)", "meaning": "适度共振在截频点托起柔和人声般的泛音峰，赋予冰冷锯齿波肉感光泽"},
+      {"piano": "高音区琴弦无制音器", "synth": "Filter Keytrack (45%)", "meaning": "钢琴越高音泛音越亮自由；开启 Keytrack 让右手 G4/F4 延伸音自然透亮不发闷"},
+      {"piano": "拉弓/呼吸式触键延展", "synth": "ENV 2 (Filter Env)", "meaning": "85ms 慢起音让和弦先由暗转明，再于 900ms 缓慢收敛，创造情绪悬停感"}
+    ],
+    "serum2_params": [
+      {
+        "module": "OSC A",
+        "param": "主干锯齿波",
+        "value": "Analog Saw · Unison 5 · Detune 0.12",
+        "why": "延续昨日克制失谐纪律，在 Drop 2 的纯四/纯五度宽间距里保持干净立体相位。"
+      },
+      {
+        "module": "OSC B",
+        "param": "脉宽方波微染色",
+        "value": "Basic Shapes (Square) · PW 38% · Level 28%",
+        "why": "不对称方波带来奇次谐波木管质感，和锯齿波互补出厚润而不单薄的英国地下和弦底色。"
+      },
+      {
+        "module": "FILTER 1",
+        "param": "主呼吸低通（A+B）",
+        "value": "MG Low 18 · Cutoff 480Hz · Res 22% · Drive 18%",
+        "why": "对应技法 10–11：18dB 斜率兼具温度与轮廓；22% 共振在扫频经过时泛起丝滑泪感。"
+      },
+      {
+        "module": "FILTER 2",
+        "param": "串联高通护城河",
+        "value": "Series → High 12 · Cutoff 135Hz · Res 10%",
+        "why": "对应技法 09：在合成器内部先于 FX 级切净 135Hz 以下残留，与 Sub Bass 划清物理边界。"
+      },
+      {
+        "module": "KEYTRACK & ENV 2",
+        "param": "音域平衡 + 呼吸包络",
+        "value": "Keytrack +45%；ENV2 A85 D900 S24% R620→Cut +42%",
+        "why": "对应技法 12–13：让每次按下和弦时泛音像浪花缓缓推开再退回，且左右手音色明暗天然统一。"
+      },
+      {
+        "module": "TRACK 2 (SUB)",
+        "param": "128 BPM 扎实 Sub",
+        "value": "Serum 2 Sine + 2nd Harm 15% · Mono Glide 35ms",
+        "why": "演奏 `F1 → Bb1 → Eb1 → C1`，轻加 15% 二次泛音让手机/小音箱也能清晰听出根音旋律走向。"
+      }
+    ],
+    "vst_layering": [
+      {
+        "plugin": "FabFilter Volcano 3",
+        "role": "放进 Ableton Audio Effect Rack 平行湿声链：双极点 Bandpass 随 LFO 1/2 小节轻微左右游走，由 Macro 1 统一控制开合。"
+      },
+      {
+        "plugin": "Rhodes Anthology",
+        "role": "以 -10dB 只叠在右手 `Bb3–G4` 声部（高通 260Hz），补足 Filter 关闭暗调时刻的手指木槌触键确认感。"
+      },
+      {
+        "plugin": "FabFilter Pro-Q 3",
+        "role": "挂在 Drop 2 Chords 总线：M/S 模式把 Side 侧声道 220Hz 以下切净，确保宽广立体声只在 中高频展开。"
+      },
+      {
+        "plugin": "ValhallaVintageVerb",
+        "role": "Send 轨设为 `1970s` Hall（Decay 2.8s、Low Cut 340Hz、High Cut 5.8kHz），精准承接 Drop 2 宽声部的空间延展。"
+      }
+    ]
+  },
+  "ableton_groove": {
+    "title": "Ableton Live 8 小节平行滤波能量弧 × 128 BPM 情绪 House 呼吸网格",
+    "bpm_swing": "128 BPM · Groove: Logic 16 Swing 54%",
+    "sidechain_steps": [1, 5, 9, 13],
+    "energy_arc": [
+      {"bar": "Bar 1–2", "label": "Drop 2 闭合低通 + 仅留暗色调呼吸", "lvl": 34},
+      {"bar": "Bar 3–4", "label": "Sub 滑入 + Macro 1 推开 Volcano 平行链", "lvl": 65},
+      {"bar": "Bar 5–6", "label": "四拍 Kick 进入 + ShaperBox 1/4 侧链脉动", "lvl": 95},
+      {"bar": "Bar 7–8", "label": "Cm9 顶音落位 + 共振扫频回落留白", "lvl": 78}
+    ],
+    "tracks": [
+      {"name": "1. Kick (4/4 稳拍)", "color": "navy", "steps": [1, 5, 9, 13], "accents": [1, 5, 9, 13], "offset": "0ms (四拍脉冲)"},
+      {"name": "2. Clap / Snare", "color": "coral", "steps": [5, 13], "accents": [5, 13], "offset": "+6ms (松弛后坐)"},
+      {"name": "3. Open/Cl Hat", "color": "teal", "steps": [2, 3, 6, 7, 10, 11, 14, 15], "accents": [3, 7, 11, 15], "offset": "+11ms (反拍推力)"},
+      {"name": "4. Serum Drop 2", "color": "orange", "steps": [1, 4, 9, 12], "accents": [1, 9], "offset": "+8ms (双滤波呼吸)"},
+      {"name": "5. Mono Sub Bass", "color": "cobalt", "steps": [1, 3, 7, 9, 11, 15], "accents": [1, 9], "offset": "35ms Glide"},
+      {"name": "6. Volcano 3 Wet", "color": "violet", "steps": [1, 9], "accents": [1, 9], "offset": "Macro 1 平行开合"}
+    ]
+  },
+  "ableton_lab": {
+    "session_goal": "在 Ableton Live 128 BPM 工程中，为刚刚弹出的 Drop 2 开放和声搭建一条「Dry 保真底座 + Wet Volcano 3 平行滤波」Audio Effect Rack，用 Macro 1 单旋钮现场演奏出 8 小节泛音潮汐。",
+    "steps": [
+      {
+        "title": "双手分轨或全长弹录 Drop 2（严守 135Hz 底线）",
+        "detail": "128 BPM 下亲手弹录 `Fm9 → Bb13 → Ebmaj9 → Cm9`（切忌鼠标硬画，保留双手轻微分开落键的 Human Feel），确认 MIDI Clip 最低音停在 `D3`。"
+      },
+      {
+        "title": "搭建平行滤波机架（Audio Effect Rack）",
+        "detail": "在 Serum 2 音轨后建一个 Audio Effect Rack，点击左侧 Chain 列表建两条链：`Chain 1 (Dry Core)` 保持原声低通温度；`Chain 2 (Air Filter)` 放入 `FabFilter Volcano 3` 设为高切带通，输出音量设 `-4dB`。"
+      },
+      {
+        "title": "单旋钮 Macro 1 统筹双滤波开合",
+        "detail": "按 `Map` 将 **Macro 1** 同时映射到 Serum 2 的 `Filter 1 Cutoff`（360Hz→2.4kHz）与 Rack 内 Volcano 3 的 `Wet Bandpass Frequency`（600Hz→5.2kHz）及 Chain 2 音量。轻拧一个旋钮，整轨立刻像涨潮般明亮宽广。"
+      },
+      {
+        "title": "128 BPM 四拍侧链呼吸与反拍 Hat 推力",
+        "detail": "在 Kick 敲击的 `[1, 5, 9, 13]` 步进上用 ShaperBox 3 给 Chords Bus 做 1/4 长度、50% 深度的柔和侧链；反拍 Open Hat（步进 3、7、11、15）叠入 Logic 16 Swing 54%，制造稳而不僵的舞池心跳。"
+      },
+      {
+        "title": "实时手推 Macro 1 录制 8 小节能量弧线",
+        "detail": "打开全局 Arrangement Overdub，一边播放 8 小节循环，一边用实体 MIDI 旋钮或鼠标在 Bar 1–6 缓慢推开 Macro 1、Bar 7–8 优雅收回，完成充满人味的情绪动态曲线。"
+      }
+    ],
+    "mix_tip": "联动《电子音乐创作法》CH1 声音存在感原则：很多初学者把滤波关闭后发现“和弦听不清”，第一反应是狂推 Track Fader 音量——这是大忌！正确做法是保持音量不动，微调 `Filter 1 Resonance` 至 `20–25%` 或在 `Volcano 3` 平行链补一点 `1.2kHz` 带通，只用泛音聚焦就能让暗色调和弦稳站混音中央。"
+  },
+  "ab_experiments": [
+    {
+      "name": "实验 A｜密集 Rootless vs Drop 2 跨手滤波响应",
+      "state_a": "昨天密集 Rootless + Resonance 25% 扫频",
+      "state_b": "今日 Drop 2 开放声部 + 同参数扫频",
+      "listen_for": "注意听 Resonance 扫过 `500Hz–1.5kHz` 时的区别：A 状态易产生浑浊金属共振，B 状态因纯四/纯五度留白而呈现如丝绸般通透的玻璃光泽。"
+    },
+    {
+      "name": "实验 B｜关闭 Keytrack vs 开启 Keytrack 45%",
+      "state_a": "Keytrack 0%（固定 Cutoff 480Hz）",
+      "state_b": "Keytrack +45% + Filter 2 HPF 135Hz",
+      "listen_for": "从 `Fm9` 弹到 `Ebmaj9` 高音 `F4`：听 A 状态高音像被捂住嘴发闷，B 状态高音延伸泛音自然苏醒，同时低端依然稳如磐石。"
+    }
+  ],
+  "skill_axes": [
+    {"name": "爵士和弦 Voicing", "prev_score": 52, "curr_score": 59},
+    {"name": "声部导进与重配", "prev_score": 47, "curr_score": 54},
+    {"name": "Serum 2 合成设计", "prev_score": 34, "curr_score": 43},
+    {"name": "Ableton 律动编曲", "prev_score": 37, "curr_score": 44},
+    {"name": "情绪采样与人声", "prev_score": 26, "curr_score": 30},
+    {"name": "低频与空间混音", "prev_score": 31, "curr_score": 38}
+  ],
+  "practice_blocks": [
+    {"duration": "15 分钟", "stage": "阶段 1｜Drop 2 拆手肌肉重塑", "task": "脱离 DAW，在 Eb/Ab/G 三调上把 Rootless 次高音移至左手下方八度，体验每手只弹 2 音的极简锚点导进。"},
+    {"duration": "20 分钟", "stage": "阶段 2｜双滤波五参数盲听对比", "task": "在 Serum 2 分别测试 12/18/24dB 斜率、Res 0% vs 35%、Keytrack 0% vs 45%，用耳朵记住每种滤波性格。"},
+    {"duration": "25 分钟", "stage": "阶段 3｜平行滤波 Rack 与 8 小节录制", "task": "搭建 Dry + Volcano 3 平行链，绑定 Macro 1，配合 128 BPM 四拍侧链手录一条完整 8 小节呼吸自动化。"},
+    {"duration": "15 分钟", "stage": "阶段 4｜原创 Drop 2 变体创作", "task": "保留今日双滤波音色，自己写一组 4 小节新进行（如 Abmaj9-Gm7-Fm9-Ebmaj9），用 Drop 2 手录并导出 WAV。"}
+  ],
+  "practice": {
+    "checklist": [
+      "能把任意 4 音 Rootless 在 3 秒内拆成 2+2 跨手 Drop 2，并流畅连弹 `Fm9→Bb13→Ebmaj9→Cm9`",
+      "已完成「实验 A（密集 vs Drop 2 滤波扫频）」，亲耳听出纯四/纯五度留白带来的通透呼吸感",
+      "已在 Serum 2 亲手构建双滤波串联音色并保存预设 `02_Fred_Breathing_Drop2`",
+      "已完成「实验 B」，验证 `Keytrack 45%` 与 `ENV 2` 慢起音对不同音域泛音的平衡作用",
+      "已在 Ableton 搭出 `Dry + FabFilter Volcano 3` 平行滤波 Rack，并用 Macro 1 录制 8 小节能量弧",
+      "已导出今日 8 小节情绪 House Demo 与 1 条个人原创 Drop 2 变体 WAV 归档"
+    ],
+    "quiz": "为什么在 Filter 1 前后加 22% Resonance 扫频时，把昨天紧凑的 Rootless 改成今天的 Drop 2 开放声部后，刺耳的“嗡嗡声”会瞬间变成高级的电影空间感？",
+    "quiz_hint": "密集排列的根/三/五/七/九音在 `250–600Hz` 中低频区彼此间距只有大/小二度（1–2 个半音），当 Resonance 放大局部频段时，多个相邻基频与低次泛音会同时落入共振峰产生混浊拍频；而 Drop 2 拉开至纯四/纯五度后，同一瞬间只有一个声部的泛音穿过共振峰，声音便瞬间如水晶般纯净立体。",
+    "next_preview": "【Day 03｜极简 3 音 Shell Voicing + 顶部张力音（9/11/13）× LFO 微漂移模拟磁带温度】今天我们学会了用 Drop 2 和双滤波器雕刻宏大空间；明天我们将把左手精简到极致的 3 音 Shell 核心（1-3-7），解放右手在高音区挥洒 9/#11/13 爵士高光，并用《合成器音乐创作法》技法 14–19 的 LFO 调制 + BABY Audio TAIP 造出有呼吸体温的 Lo-Fi House 质感！"
+  }
+}

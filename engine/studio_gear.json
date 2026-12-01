@@ -1,0 +1,79 @@
+{
+  "version": "1.0",
+  "daw": "Ableton Live",
+  "student_profile": {
+    "background": "20年钢琴演奏爱好者（具备扎实键盘指法、视奏与传统和声功底）",
+    "core_goals": [
+      "高强度掌握现代爵士和弦 Voicing、声部导进（Voice Leading）与重配（Reharmonization）",
+      "精通以 Fred again.. 为代表的当代情绪电子音乐（UK Garage / Emotional House / Stutter House / Ambient / Neo-Soul Electronica）制作工作流",
+      "系统吃透《合成器音乐创作法（99种技法）》与《电子音乐创作法》并全面落地到 Serum 2 与本机音源"
+    ],
+    "dj_midi_hardware_reference": "E:/Repertoty/学习/DDJ-SB3_MIDI_Message_List_E1.pdf"
+  },
+  "reference_books": {
+    "synth_bible": {
+      "path": "E:/Repertoty/学习/合成器音乐创作法.pdf",
+      "title": "圖解合成器音樂創作法：99種技法一次學會，原創音色隨心所欲",
+      "parts": [
+        "PART 1 基本參數 (01-25): 泛音/聲音流向/振盪器/振幅波封/濾波器/調變/LFO×OSC/Filter/Amp/EG×OSC/OSC×OSC/音色設計定理",
+        "PART 2 貝斯 (26-40): Electro Funk/New Wave/Detroit Techno/IDM/Electro House/Hip-Hop/Funk/R&B/House性感貝斯/正弦波Sub/DnB/Dubstep/M1匹克貝斯",
+        "PART 3 襯底/和弦類型 & FM音色 (41-58): 明亮/陰鬱/莊嚴/透明/可變/波形編輯襯底/電鋼琴/電風琴/House/弦樂/管樂伴奏/FM音色與FM貝斯/管樂/襯底",
+        "PART 4 序列 & 主奏 & 效果音 (59-75): 極簡/方波/閃亮/凶猛/可變序列/正弦/噪音/吉他/長笛/和弦主奏/類比鼓組(Kick/Snare/Hi-Hat)/風聲/射擊/科幻FX",
+        "PART 5 Acid類型的音色 (76-84): 303秘密/滑音活用/Bass+Riff/即時操控/破音Acid",
+        "PART 6 聲碼器 (85-90): 聲碼器設定/參數/音色設計①-③",
+        "PART 7 「演奏」音色 (91-99): MIDI控制器/CC/即時演奏Cutoff&Resonance/Automation記錄/Pitch Bend樂句/音量操控/現場表演合成器操控"
+      ]
+    },
+    "electronic_mix_bible": {
+      "path": "E:/Repertoty/学习/电子音乐创作法.pdf",
+      "title": "圖解電子音樂創作法：從基礎知識到風格活用，徹底解說專業混音與聲音製造技巧",
+      "chapters": [
+        "CH1 混音前基礎 (01-07): 等響度曲線/音壓/頻率平衡/前級類比輸出",
+        "CH2 混音與聲音製造基礎 (01-14): EQ想像頻率/分頻點/壓縮器/Kick/Snare/Hi-Hat/Perc/Bus Comp/Bass/Synth聲音製造",
+        "CH3 電子音樂混音10技巧 (01-10): 遮蔽效應/側鏈Low End/多頻段壓縮/平行處理/手動壓縮/多軌混音/零交越點剪輯/主控EQ/失真倍頻/2Mix波形判讀",
+        "CH4 不同曲風混音 (01-04): Lo-Fi/Bass+Kick流行編曲/流行EDM/New R&B"
+      ]
+    }
+  },
+  "installed_vst3_arsenal": {
+    "flagship_synths": [
+      "Serum 2 (Xfer - Wavetable / Multisample / Granular / Spectral / Sample / Dual Filter / Bus FX)",
+      "Arturia Pigments (Polychrome / Granular / Harmonic / Utility Engine)",
+      "Arturia Analog Lab V",
+      "Roland Cloud JUNO-106 (Classic Warm Chorus Pads & Stabs)",
+      "Roland Cloud TB-303 (Acid Bassline)",
+      "Roland Cloud SYSTEM-100 & PROMARS & ZENOLOGY",
+      "Native Instruments Massive X / Massive / Reaktor 6",
+      "Dawesome Kult & Myth (Chaotic / Spectral / Organic Resynthesis)",
+      "Synapse Audio DUNE 3",
+      "Waldorf Microwave 1",
+      "BABY Audio BA-1 & Atoms",
+      "FabFilter Twin 3",
+      "Nexus / Polyscape Nova / BioTek 3"
+    ],
+    "keys_jazz_acoustic": [
+      "Rhodes Anthology (Authentic Electric Piano for Jazz & Neo-Soul)",
+      "Arturia Augmented GRAND PIANO / STRINGS / VOICES / BRASS / YANGTZE",
+      "AIR Fabric Piano / Fabric Electric Piano / Stage Piano / Organ",
+      "Native Instruments Kontakt 8",
+      "Ample Guitar SJ (AGSJ - Semi-Hollow Jazz Guitar) & AGM",
+      "Toontrack Superior Drummer 3 & EZdrummer 3",
+      "Roland Cloud TR-808 & TR-909"
+    ],
+    "fred_again_vocal_space_rhythm_fx": [
+      "ValhallaDSP Full Suite (ValhallaVintageVerb / ValhallaSupermassive / ValhallaShimmer / ValhallaDelay / ValhallaRoom / ValhallaPlate / ValhallaUberMod / ValhallaFreqEcho)",
+      "FabFilter Full Suite (Pro-Q 3 / Pro-C 2 / Pro-L 2 / Pro-MB / Pro-R / Saturn 2 / Timeless 3 / Volcano 3)",
+      "Cableguys ShaperBox 3 (Sidechain Volume / Filter / Time Stutter / Width / Drive)",
+      "PaulXStretch (Extreme Ambient Resampling & Vocal/Piano Drone Stretching)",
+      "Dawesome Love (Granular Shimmer Ambient Space)",
+      "BABY Audio Suite (Super VHS / TAIP / Spaced Out / Crystalline / Transit 2 / Humanoid / IHNY-2)",
+      "Celemony Melodyne & Antares Auto-Tune Vocodist & Nuro Audio Xvox Pro",
+      "Zynaptiq ORANGE VOCODER & MORPH 3 PRO & UNMIX DRUMS",
+      "Denise Audio (Bad Tape 2 / Bass XXL / Sub Generator / Perfect Room 2 / Motion Filter)",
+      "iZotope Ozone 12 Full Mastering Suite",
+      "DMGAudio Suite (EQuilibrium / TrackComp / Limitless / PitchFunk)",
+      "Fuse Audio Labs Analog Preamps, Plate Reverbs & Vintage Compressors",
+      "SpliceBridge"
+    ]
+  }
+}

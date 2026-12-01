@@ -1,0 +1,329 @@
+{
+  "version": "1.0",
+  "current_lesson_index": 3,
+  "completed_lessons": [
+    {
+      "id": "D01",
+      "date": "2026-11-29",
+      "title": "拆掉左手根音！Rootless A/B Voicing 与 Serum 2 温暖情绪和弦垫"
+    },
+    {
+      "id": "D02",
+      "date": "2026-11-30",
+      "title": "Drop 2 开放声部与滤波器泛音呼吸感（Cutoff × Filter Envelope）"
+    },
+    {
+      "id": "D03",
+      "date": "2026-12-01",
+      "title": "Shell Voicing + 顶部张力音（9/11/13）与 LFO 微漂移模拟磁带温度"
+    }
+  ],
+  "modules": [
+    {
+      "id": "M1",
+      "name": "模块一：钢琴思维重构 × 爵士基础 Voicing × 合成器底层物理",
+      "lessons": [
+        {
+          "id": "D01",
+          "title": "拆掉左手根音！Rootless A/B Voicing 与 Serum 2 温暖情绪和弦垫",
+          "jazz_focus": "Bill Evans Rootless A/B 型（3-5-7-9 与 7-9-3-5）在 ii-V-I 中的丝滑声部导进，把 20 年钢琴厚重左手让位给 Sub Bass",
+          "book_ref": "《合成器音乐创作法》PART 1 技法 01-08（泛音基本知识、声音流向、振荡器①-④、振幅波封 ADSR）",
+          "synth_vst": "Serum 2（Wavetable + Analog Saw/Tri + 振幅 ADSR 塑形）+ Rhodes Anthology + ValhallaVintageVerb",
+          "ableton_focus": "Ableton Live MIDI Scale/Chord 检验 + 132 BPM UKG/Emotional House 情绪钢琴铺底与高通切低频腾出 Bass 空间",
+          "key_bpm": "F Minor / Ab Major · 132 BPM"
+        },
+        {
+          "id": "D02",
+          "title": "Drop 2 开放声部与滤波器泛音呼吸感（Cutoff × Filter Envelope）",
+          "jazz_focus": "把密集钢琴七/九和弦转为 Drop 2 宽广立体声部，打造 Fred again.. 式“像在伦敦深夜呼吸”的合成器大空间",
+          "book_ref": "《合成器音乐创作法》PART 1 技法 09-13（滤波器①-⑤：LPF/HPF/BPF、Slope、Resonance、Keytrack）",
+          "synth_vst": "Serum 2（双滤波器 MG Low 18 + High 12 + Filter Env + Keytrack）+ FabFilter Volcano 3",
+          "ableton_focus": "Ableton Live Audio Effect Rack 制作 Dry/Wet 平行滤波宏旋钮（Macro）实时演奏滤波开合",
+          "key_bpm": "C Minor / Eb Major · 128 BPM"
+        },
+        {
+          "id": "D03",
+          "title": "Shell Voicing + 顶部张力音（9/11/13）与 LFO 微漂移模拟磁带温度",
+          "jazz_focus": "极简三音核心（1-3-7）+ 右手张力延伸音（9/11/13），学会在电子编曲中用最少音符制造最高级爵士张力",
+          "book_ref": "《合成器音乐创作法》PART 1 技法 14-19（调变①-③、LFO×振荡器/滤波器/音量）",
+          "synth_vst": "Serum 2（LFO 微调 Fine Pitch 模拟模拟机漂移 + Chaos Mod）+ BABY Audio Super VHS / TAIP",
+          "ableton_focus": "Ableton Live LFO Max for Live 调制多参数，制造“活体呼吸”的 Lo-Fi House 和弦质感",
+          "key_bpm": "D Minor / F Major · 124 BPM"
+        },
+        {
+          "id": "D04",
+          "title": "Quartal Voicing（四度叠置和弦）× EG 音高打击感与 House 经典 Stab",
+          "jazz_focus": "McCoy Tyner / Bill Evans“So What”四度和声结构，瞬间打破传统三度叠置的甜腻感，植入 Deep House / UKG Stab",
+          "book_ref": "《合成器音乐创作法》PART 1 技法 20-25（EG×振荡器、振荡器×振荡器 Sync/FM/Ring、音色设计定理）",
+          "synth_vst": "Serum 2（Pitch Env 瞬态敲击 + OSC A→B FM 微调制）+ Roland Cloud JUNO-106",
+          "ableton_focus": "Ableton Live Resampling 将 Quartal 和弦 Stab 渲染成音频，再用 Simpler Classic/Slice 模式做切分演奏",
+          "key_bpm": "G Minor · 130 BPM"
+        },
+        {
+          "id": "D05",
+          "title": "Neo-Soul / Robert Glasper 平行和弦滑移与人声采样情绪切片（Fred again.. 核心课）",
+          "jazz_focus": "Constant Structure（固定结构平行移动）+ maj9 / m11 悬浮和弦，构建无解决感的迷幻情绪循环",
+          "book_ref": "《电子音乐创作法》CH1 01-07（等响度曲线、频率平衡、声音存在感与模拟染色）",
+          "synth_vst": "Rhodes Anthology + Serum 2（Multisample/Sample 引擎叠层）+ Celemony Melodyne + ValhallaSupermassive",
+          "ableton_focus": "Ableton Live Simpler Slice 模式（Transient/Manual）复刻 Fred again.. 人声碎片情绪切片 + 16 分音符微延迟 Swing",
+          "key_bpm": "Eb Major / C Minor · 134 BPM"
+        }
+      ]
+    },
+    {
+      "id": "M2",
+      "name": "模块二：低频统治力 × 贝斯合成圣经 × 爵士 Walking 与电子 Sub 融合",
+      "lessons": [
+        {
+          "id": "D06",
+          "title": "三全音替代（Tritone Sub）低音线与低徊正弦波 Sub Bass",
+          "jazz_focus": "利用 bII7 替代 V7 制造半音下行低音张力，并精准控制 Sub Bass 在 35-65Hz 的基频纯净度",
+          "book_ref": "《合成器音乐创作法》PART 2 技法 34-36（R&B 抒情贝斯、House/R&B 性感贝斯、低徊正弦波贝斯）",
+          "synth_vst": "Serum 2（Pure Sine Sub + 奇次谐波轻饱和 + Mono Legato Glide）+ Denise Audio Bass XXL",
+          "ableton_focus": "Ableton Live Utility Bass Mono（120Hz 以下单声道）+ ShaperBox 3 精准相位对齐侧链闪避",
+          "key_bpm": "Bb Minor · 130 BPM"
+        },
+        {
+          "id": "D07",
+          "title": "Slash Chords（转位低音和弦）× 电音放克与底特律 Techno 粗犷贝斯",
+          "jazz_focus": "利用转位和弦（如 Fmaj7/G、Abmaj7/Bb）制造 Fred again.. 招牌的“悲伤而昂扬的悬停感”，低音不动而上方和声流转",
+          "book_ref": "《合成器音乐创作法》PART 2 技法 26-30（电音放克/新浪潮/底特律 Techno/IDM/Electro House 贝斯）",
+          "synth_vst": "Serum 2（Detuned Saw + Bandpass/Notch 染色 + Hyper/Dimension）+ FabFilter Saturn 2",
+          "ableton_focus": "Ableton Live Frequency Splitter（音频效果机架分频处理：Sub 干净单声道 + Mid Bass 立体声饱和）",
+          "key_bpm": "E Minor · 128 BPM"
+        },
+        {
+          "id": "D08",
+          "title": "Backdoor Progression（bVII7 → I）× UK Garage Reese Bass 能量铺底",
+          "jazz_focus": "爵士后门终止（iv7 - bVII7 - Imaj9）的情绪拉扯感，嫁接伦敦地下 UKG 标志性的流动 Reese Bass",
+          "book_ref": "《合成器音乐创作法》PART 2 技法 31-33、37（嘻哈肥厚贝斯、可变怪诞贝斯、凶猛 DnB 贝斯）",
+          "synth_vst": "Serum 2（双失谐锯齿波 + LFO 相位缓慢漂移 + 低通 24dB 染色）+ Native Instruments Massive X",
+          "ableton_focus": "Ableton Live Groove Pool（MPC 16 Swing / Logic 16 Swing 56-62%）打造地道 UK Garage 错拍摇摆感",
+          "key_bpm": "F# Minor · 134 BPM"
+        },
+        {
+          "id": "D09",
+          "title": "爵士经过减七和弦（Diminished Passing）× Dubstep Wobble 与动态贝斯雕塑",
+          "jazz_focus": "Barry Harris 减六和声体系（Major 6th Diminished Scale）在电子乐小节衔接中的丝滑过渡，连接动感 Wobble/Pluck Bass",
+          "book_ref": "《合成器音乐创作法》PART 2 技法 38-40（Dubstep 贝斯①-②、M1 匹克贝斯）",
+          "synth_vst": "Serum 2（FM + LFO 变速 Rate 自动化 + Multi-band Compressor OTT 质感）+ Roland Cloud TR-909",
+          "ableton_focus": "Ableton Live Automation Lanes 精细雕刻 LFO Rate 1/4 → 1/8T → 1/16 递进拉升（Tension & Release）",
+          "key_bpm": "A Minor · 138 BPM"
+        },
+        {
+          "id": "D10",
+          "title": "低频相位与 Kick-Bass 黄金关系（遮蔽效应与侧链 Low End）",
+          "jazz_focus": "检查钢琴低音区、Synth Bass 与 Kick 之间的频率打架，用和声转位解决混音浑浊而非盲目切 EQ",
+          "book_ref": "《电子音乐创作法》CH2 07/12 & CH3 01-02（大鼓与贝斯声音制造、遮蔽效应、侧链打造清晰 Low End）",
+          "synth_vst": "FabFilter Pro-Q 3（动态 EQ 侧链避让）+ ShaperBox 3（多频段只闪避 150Hz 以下）+ Roland TR-808",
+          "ableton_focus": "Ableton Live Drum Rack 选鼓调音（Kick 基频对齐主调音高）+ Glue Compressor 平行总线塑形",
+          "key_bpm": "C Minor · 130 BPM"
+        }
+      ]
+    },
+    {
+      "id": "M3",
+      "name": "模块三：情绪声景 × 爵士延伸色彩 × Pad / 伴奏与 FM 音色圣经",
+      "lessons": [
+        {
+          "id": "D11",
+          "title": "Modal Interchange（调式互换：借用小调 bVI / bVII / iv）× 史诗感弦乐与情绪衬底",
+          "jazz_focus": "在大调情绪歌曲中精准借用平行小调的 bVImaj7、iv9 与 bVIImaj9，瞬间制造 Fred again.. 标志性的“热泪盈眶反转”",
+          "book_ref": "《合成器音乐创作法》PART 3 技法 41-44（明亮/阴郁/庄严/轻薄透明弦乐衬底）",
+          "synth_vst": "Serum 2（Unison 7-Voice Detune + 慢 Attack/Release + Spectral/Wavetable 演变）+ Arturia Augmented STRINGS + PaulXStretch",
+          "ableton_focus": "Ableton Live 极长混响冻结（Reverb Freeze / Resample）+ Reverse Swell 制作段落情绪推手",
+          "key_bpm": "Ab Major / Ab Minor 互换 · 128 BPM"
+        },
+        {
+          "id": "D12",
+          "title": "Lydian 悬浮和弦（#11）× 可变波形编辑衬底与颗粒合成（Serum 2 Granular）",
+          "jazz_focus": "用 maj7(#11) 与 Lydian 调式取代呆板的大三和弦，赋予电子音乐电影配乐般的悬浮光晕",
+          "book_ref": "《合成器音乐创作法》PART 3 技法 45-47（音色可变衬底①-②、活用波形编辑功能制作衬底）",
+          "synth_vst": "Serum 2（Granular 颗粒引擎载入自录钢琴和弦 + Wavetable Editor 自定义谐波）+ Arturia Pigments + Dawesome Love",
+          "ableton_focus": "把自己在键盘弹的 1 个 Lydian 钢琴长和弦录音 → 拖入 Serum 2 颗粒引擎 → 演化成绵延 16 小节的情绪云雾",
+          "key_bpm": "Db Lydian · 126 BPM"
+        },
+        {
+          "id": "D13",
+          "title": "Upper Structure Triads（上层三和弦：II/V、bVI/V）× 电钢琴与电风琴电子伴奏",
+          "jazz_focus": "左手弹 3-7 导音，右手叠加高张力大/小三和弦（如 G7 上叠 E 大三和弦得到 G13b9），把高阶爵士声响带入 Neo-House",
+          "book_ref": "《合成器音乐创作法》PART 3 技法 48-50（电钢琴风格/电风琴风格/House 类型伴奏音色）",
+          "synth_vst": "Rhodes Anthology + Serum 2（Organ/EP 谐波叠加）+ ValhallaVintageVerb + BABY Audio Crystalline",
+          "ableton_focus": "Ableton Live Chord Stabs 切分节奏编排 + Beat Repeat / Auto Pan 做立体声微抖动伴奏层",
+          "key_bpm": "C Major / A Minor · 124 BPM"
+        },
+        {
+          "id": "D14",
+          "title": "Sus4 / 11 悬留和声链（Herbie Hancock 式）× 弦乐/管乐与可变电子伴奏",
+          "jazz_focus": "利用 9sus4 / 13sus4 连续悬停不解决，构建极具都市夜色感的 Nu-Jazz / Broken Beat 律动底座",
+          "book_ref": "《合成器音乐创作法》PART 3 技法 51-53（弦乐/管乐/可变类型伴奏音色）",
+          "synth_vst": "Arturia Augmented BRASS & GRAND PIANO + Serum 2（Brass Swell Filter Env）+ Ample Guitar SJ",
+          "ableton_focus": "Ableton Live Session View 多 Clip 排列即兴切换，打造可现场演奏的 Nu-Jazz Loop 矩阵",
+          "key_bpm": "F Minor · 118 BPM"
+        },
+        {
+          "id": "D15",
+          "title": "FM 合成深度实战 × 现代玻璃质感爵士电钢与 FM Bass / Pad",
+          "jazz_focus": "用清晰透明的 FM 谐波（DX7 基因）承载密集 9/11/13 爵士和弦而不显浑浊，对比减法合成器的频率密度差异",
+          "book_ref": "《合成器音乐创作法》PART 3 技法 54-58（挑战制作 FM 音色、FM 贝斯①-②、FM 管乐、FM 衬底）",
+          "synth_vst": "Serum 2（OSC A→B FM Warp + 精确谐波比 Octave/Ratio + Env 控制 FM Index）+ Ableton Operator",
+          "ableton_focus": "Ableton Live Operator 4-Oscillator 经典算法对比 Serum 2 FM 调制，结合 Velocity 力度映射到 FM 深度（发挥钢琴触键优势！）",
+          "key_bpm": "D Major / B Minor · 126 BPM"
+        }
+      ]
+    },
+    {
+      "id": "M4",
+      "name": "模块四：琶音序列 × 即兴主奏 × 模拟鼓组合成 × Acid 303 美学",
+      "lessons": [
+        {
+          "id": "D16",
+          "title": "爵士琶音（Arpeggio 3-5-7-9 上行）× 极简与闪亮电子序列（Arp Sequence）",
+          "jazz_focus": "将高阶爵士和弦分解为 16 分音符多节拍（Polyrhythm 3 against 4）流动序列，营造 Four Tet / Fred again.. 式催眠推进感",
+          "book_ref": "《合成器音乐创作法》PART 4 技法 59-64（极简/方波/闪亮/凶猛/可变序列①-②）",
+          "synth_vst": "Serum 2（内置 Arpeggiator / Clip Sequencer + 短 Pluck Filter Env）+ FabFilter Timeless 3",
+          "ableton_focus": "Ableton Live Arpeggiator + Velocity Random + Note Length 自动化，让机械琶音拥有人类呼吸感",
+          "key_bpm": "G Minor · 132 BPM"
+        },
+        {
+          "id": "D17",
+          "title": "Bebop / Dorian / 五声音阶即兴转电子 Lead（发挥 20 年钢琴手速优势）",
+          "jazz_focus": "用 Dorian 与小调五声加蓝调经过音在电子 Drop 段即兴演奏旋律 Hook，用 Glide/Portamento 与弯音轮赋予合成器歌唱性",
+          "book_ref": "《合成器音乐创作法》PART 4 技法 65-69（正弦波/噪音粗犷/吉他/温暖长笛/和弦风格主奏音色）",
+          "synth_vst": "Serum 2（Mono Legato + Portamento + Aftertouch/ModWheel Vibrato）+ Dawesome Kult",
+          "ableton_focus": "Ableton Live MIDI Capture 随时捕捉即兴灵感 + Audio Effect Rack 叠层干声 Lead 与 1/8D Ping-Pong 延迟",
+          "key_bpm": "C Minor · 130 BPM"
+        },
+        {
+          "id": "D18",
+          "title": "用合成器从零捏出类比鼓组（Kick/Snare/Hi-Hat）× 现代爵士碎拍律动",
+          "jazz_focus": "把爵士鼓手（J Dilla / Yussef Dayes）的 Ghost Note 与微拖拍思维移植进电子鼓编排，打破四四拍机械感",
+          "book_ref": "《合成器音乐创作法》PART 4 技法 70-72（类比鼓组①大鼓、②小鼓、③脚踏钹）& 《电子音乐创作法》CH2 07-10",
+          "synth_vst": "Serum 2（Pitch Env Sine Kick / White Noise + Body Snare / Metallic FM Hi-Hat）+ Superior Drummer 3 + Roland TR-808/909",
+          "ableton_focus": "Ableton Live Drum Rack 混搭合成鼓（提供冲击力）与真实爵士原声鼓（提供空气与人性），精细调校 Ghost Snare 力度与偏移",
+          "key_bpm": "Eb Minor · 132 BPM"
+        },
+        {
+          "id": "D19",
+          "title": "音效设计（Risers / Sweeps / Ear Candy）与 Fred again.. 环境采样融合术",
+          "jazz_focus": "利用全音阶（Whole Tone）与增三和弦制造悬疑上升张力，在 Drop 前 2 小节完成听觉真空到爆发的戏剧转折",
+          "book_ref": "《合成器音乐创作法》PART 4 技法 73-75（效果音①风声、②射击声、③科幻类型）",
+          "synth_vst": "Serum 2（Noise Osc + Resonant Bandpass Sweep + Pitch Rise）+ BABY Audio Transit 2 + ValhallaShimmer",
+          "ableton_focus": "Ableton Live 手机环境录音/对话采样处理（EQ 电话音 + 空间残响）与自动过渡效果链搭建",
+          "key_bpm": "A Minor · 130 BPM"
+        },
+        {
+          "id": "D20",
+          "title": "Acid 303 合成秘密 × 爵士蓝调 Riff 与酸味电子律动",
+          "jazz_focus": "将蓝调小调（Blues Scale）与 Phrygian 动机写进 Acid 16-Step 重音/滑音序列，碰撞出高级复古舞池张力",
+          "book_ref": "《合成器音乐创作法》PART 5 技法 76-84（303 秘密、滑音活用、Bass+高音 Riff、即时操控、破音 Acid）",
+          "synth_vst": "Roland Cloud TB-303 + Serum 2（Acid 18dB Lowpass + High Resonance + Distortion）+ FabFilter Saturn 2",
+          "ableton_focus": "Ableton Live MIDI Clip 重音（Velocity > 110 触发 Accent）与音符重叠（Legato 触发 Slide）实时录制 Cutoff/Resonance 自动化",
+          "key_bpm": "F Minor · 134 BPM"
+        }
+      ]
+    },
+    {
+      "id": "M5",
+      "name": "模块五：声码器与人声和声 × 现代重配 × 电子混音核心十技",
+      "lessons": [
+        {
+          "id": "D21",
+          "title": "用钢琴弹奏人声和声！Vocoder（声码器）× Jacob Collier / Imogen Heap / Fred again.. 风格人声合唱",
+          "jazz_focus": "用你 20 年钢琴双手直接弹奏 5-6 声部密集群音与爵士大九和弦作为 Carrier，驱动人声 Modulator 唱出震撼人心的电子和声合唱",
+          "book_ref": "《合成器音乐创作法》PART 6 技法 85-90（什么是声码器、设定、参数、音色设计①-③）",
+          "synth_vst": "Ableton Vocoder + Zynaptiq ORANGE VOCODER + Antares Auto-Tune Vocodist + Serum 2（Rich Saw Carrier）",
+          "ableton_focus": "Ableton Live External Carrier 路由设置：人声轨作调制源、MIDI 钢琴和弦轨驱动 Serum 2 锯齿波作载波，打造史诗副歌人声墙",
+          "key_bpm": "Db Major · 128 BPM"
+        },
+        {
+          "id": "D22",
+          "title": "重配大师课（Reharmonization）：给同一段人声采样配上 3 种截然不同的爵士情绪进程",
+          "jazz_focus": "固定人声主旋律不变，用代理和弦（III/VI 替换 I）、次属和弦链与平行小调借用，一键把“开心流行”改造成“深夜忧郁 Fred again..”",
+          "book_ref": "《电子音乐创作法》CH2 01-06（EQ 频率想象、分频点、压缩器与各声部音量平衡）",
+          "synth_vst": "Arturia Augmented GRAND PIANO + Rhodes Anthology + Serum 2 + FabFilter Pro-Q 3",
+          "ableton_focus": "Ableton Live Arrangement View A/B/C 三段和声重配对比工程搭建 + 人声 Formant 移调情绪塑形",
+          "key_bpm": "G Major / E Minor · 130 BPM"
+        },
+        {
+          "id": "D23",
+          "title": "平行压缩与多频段动态：让爵士原声乐器在猛烈电子鼓中站稳 C 位",
+          "jazz_focus": "解决“钢琴和弦弹太满抢鼓频、弹太薄没情绪”的两难，学会用动态控制配合和声排列密度",
+          "book_ref": "《电子音乐创作法》CH3 03-06（多频段压缩器、平行处理强化鼓组、手动压缩自然动态、多轨混音）",
+          "synth_vst": "FabFilter Pro-MB + Pro-C 2 + BABY Audio IHNY-2 + DMGAudio TrackComp",
+          "ableton_focus": "Ableton Live Return Track 平行纽约压缩（Parallel Drum Crush）+ 钢琴/合成器总线轻度 Bus Compression",
+          "key_bpm": "D Minor · 132 BPM"
+        },
+        {
+          "id": "D24",
+          "title": "音频精剪（零交越点）与 Stutter House / Glitch 人声切碎魔法",
+          "jazz_focus": "利用切分节奏（Syncopation）与三连音跨小节切分，将爵士和弦音频块切碎成 Fred again.. / Bicep 式心跳脉冲",
+          "book_ref": "《电子音乐创作法》CH3 07、09（音讯剪辑零交越点与交叉混接、失真与倍频魔法）",
+          "synth_vst": "ShaperBox 3（Volume/Time Stutter 门限切片）+ FabFilter Saturn 2 + Denise Audio Bad Tape 2",
+          "ableton_focus": "Ableton Live Audio Fade（Ctrl+Alt+F）消除切片爆音 + 1/16 Trance Gate / Stutter 自动化渐变进入 Drop",
+          "key_bpm": "F Minor · 134 BPM"
+        },
+        {
+          "id": "D25",
+          "title": "立体声场建筑学（M/S 处理与混响深度）：把单轨钢琴变成 360° 沉浸式电子声场",
+          "jazz_focus": "区分主奏声部（Center）与和声延伸泛音（Sides），把根音/三七音留中间，9/11/13 泛音铺向两侧空间",
+          "book_ref": "《电子音乐创作法》CH3 08、10（主控 EQ 建议设定、从波形图观察 2Mix）",
+          "synth_vst": "ValhallaVintageVerb / ValhallaRoom + FabFilter Pro-Q 3（Mid/Side EQ）+ iZotope Ozone 12 Imager",
+          "ableton_focus": "Ableton Live 发送轨（Send A 短 Room、Send B 长 Shimmer、Send C 1/4 Ping-Pong Delay）+ 混响后级侧链让位给干声",
+          "key_bpm": "Ab Major · 126 BPM"
+        }
+      ]
+    },
+    {
+      "id": "M6",
+      "name": "模块六：现场演奏合成器 × 风格实战混音 × 完整个人作品打磨",
+      "lessons": [
+        {
+          "id": "D26",
+          "title": "用键盘「演奏」合成器参数：MIDI CC、Cutoff/Resonance 与 Pitch Bend 表现力",
+          "jazz_focus": "像演奏原声钢琴的踏板与触键一样，把左手 Mod Wheel / Expression / Aftertouch 变成合成器的呼吸器官",
+          "book_ref": "《合成器音乐创作法》PART 7 技法 91-97（MIDI 控制器、CC、演奏 Cutoff & Resonance、记录参数动作、Pitch Bend 乐句、音量操控）",
+          "synth_vst": "Serum 2（4 Macros 映射 + Velocity/Aftertouch/ModWheel 矩阵路由）+ Arturia Analog Lab V",
+          "ableton_focus": "Ableton Live MIDI Map Mode 映射实体旋钮/控制器 + Overdub 实时录制多条有机参数自动化曲线",
+          "key_bpm": "E Minor · 128 BPM"
+        },
+        {
+          "id": "D27",
+          "title": "曲风融合实战 ①：Lo-Fi Jazz Hop × 深夜磁带感电子微律动",
+          "jazz_focus": "J Dilla 醉酒拍（Drunk Beat）+ 二五一延伸和弦（m9 - 13b9 - maj9#11）+ 模拟磁带失真美学",
+          "book_ref": "《电子音乐创作法》CH4 01（Lo-Fi 类节奏混音全流程）",
+          "synth_vst": "Rhodes Anthology + BABY Audio Super VHS & TAIP + Denise Audio Bad Tape 2 + Serum 2（Warm Sub）",
+          "ableton_focus": "Ableton Live 关闭网格（Alt 拖动微移音符）+ Vinyl Crackle 环境底噪 + 低通滤波制造胶片温暖中频",
+          "key_bpm": "Bb Major / G Minor · 86 BPM"
+        },
+        {
+          "id": "D28",
+          "title": "曲风融合实战 ②：New R&B / Neo-Soul Electronica（Kaytranada × FKJ × Fred again..）",
+          "jazz_focus": "切分 Bassline + 密集九/十一和弦急停留白 + 丝滑爵士吉他与合成器交织对话",
+          "book_ref": "《电子音乐创作法》CH4 02、04（Bass+Kick 主轴编曲 & New R&B 曲风混音）",
+          "synth_vst": "Ample Guitar SJ + Rhodes Anthology + Roland JUNO-106 + Serum 2 + ValhallaPlate",
+          "ableton_focus": "Ableton Live 律动拉扯（Kick 提前 5ms / Snare 滞后 12ms）+ 干湿分离的现代 R&B 人声切片混音",
+          "key_bpm": "C# Minor · 116 BPM"
+        },
+        {
+          "id": "D29",
+          "title": "曲风融合实战 ③：Emotional EDM / Festival House 能量结构与母带压限（Ozone 12）",
+          "jazz_focus": "将高情绪爵士和声进行完整延展为 3 分钟电子曲式（Intro → Build-up → Emotional Drop → Breakdown Piano Solo → Final Climax）",
+          "book_ref": "《电子音乐创作法》CH4 03（流行 EDM 混音与能量控制）",
+          "synth_vst": "Serum 2 + FabFilter Pro-L 2 + iZotope Ozone 12（Stabilizer / Low End Focus / Maximizer）+ DMGAudio Limitless",
+          "ableton_focus": "Ableton Live 完整曲式能量曲线检查（LUFS 响度参考 -8 至 -6 LUFS 俱乐部标准 vs -14 LUFS 流媒体动态对比）",
+          "key_bpm": "F Minor · 132 BPM"
+        },
+        {
+          "id": "D30",
+          "title": "终极毕业战：Fred again.. 式 Live Hybrid Set（钢琴实时演奏 × 合成器操控 × 人声采样现场演绎）",
+          "jazz_focus": "综合运用全部爵士和声语汇（Rootless、Drop 2、Quartal、Modal Interchange、重配）实现 4 分钟无间断个人电子音乐现场演绎",
+          "book_ref": "《合成器音乐创作法》PART 7 技法 98-99（现场表演的合成器操控①-②）",
+          "synth_vst": "Serum 2 + Rhodes Anthology + Ableton Simpler + ValhallaSupermassive + ShaperBox 3（全局演出架）",
+          "ableton_focus": "Ableton Live Session View 演出工程架构（Scene 切换、Dummy Clip 效果触发、Master DJ Filter/Wash-Out Macro 宏控制）",
+          "key_bpm": "自选调性 · 128–134 BPM"
+        }
+      ]
+    }
+  ]
+}

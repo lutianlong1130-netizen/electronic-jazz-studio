@@ -1,0 +1,88 @@
+{
+  "version": "1.0",
+  "last_updated": "2026-12-01",
+  "total_days_completed": 3,
+  "skill_axes": [
+    {
+      "id": "jazz_voicing",
+      "name": "爵士和弦 Voicing",
+      "prev_score": 59,
+      "curr_score": 66,
+      "note": "掌握 D Minor / F Major 极简 3 音 Shell 外壳（1-3-7）+ 右手 2 音 9/11/13 顶部高光（Gm11-C13-Fmaj13-Dm11）"
+    },
+    {
+      "id": "voice_leading",
+      "name": "声部导进与重配",
+      "prev_score": 54,
+      "curr_score": 61,
+      "note": "完成五音彻底减法与 Bb3/F3 锚点导进，理解壳—肉分离法跨调推演"
+    },
+    {
+      "id": "synth_design",
+      "name": "Serum 2 / 合成设计",
+      "prev_score": 43,
+      "curr_score": 52,
+      "note": "吃透《合成器音乐创作法》技法 14-19，打通 LFO→Fine Pitch (±9ct)/Cutoff/Amp 与 Chaos 有机漂移"
+    },
+    {
+      "id": "ableton_groove",
+      "name": "Ableton 律动与编曲",
+      "prev_score": 44,
+      "curr_score": 51,
+      "note": "构建 124 BPM Lo-Fi House 切分律动，用 Max for Live LFO 联动 TAIP/Super VHS 呼吸"
+    },
+    {
+      "id": "vocal_sampling",
+      "name": "情绪采样与人声切片",
+      "prev_score": 30,
+      "curr_score": 34,
+      "note": "通过磁带 Wash 气口与 11-13kHz 滚降营造胶片人声空气留白"
+    },
+    {
+      "id": "mix_space",
+      "name": "低频与空间混音",
+      "prev_score": 38,
+      "curr_score": 45,
+      "note": "掌握极简 5 音降低 TAIP 磁带互调失真（IMD）纪律与 125Hz 高通 + 12kHz 温柔模拟滚降"
+    }
+  ],
+  "mastered_voicings": [
+    "Bbm9 (Rootless A: Db3-F3-Ab3-C4)",
+    "Eb13 (Rootless B: Db3-F3-G3-C4)",
+    "Abmaj9 / Fm11 Pivot (C3-Eb3-G3-Bb3)",
+    "Fm9 (Drop 2: Eb3-Ab3-C4-G4)",
+    "Bb13 (Drop 2: D3-Ab3-C4-G4)",
+    "Ebmaj9 (Drop 2: D3-G3-Bb3-F4)",
+    "Cm9 (Drop 2: D3-G3-Bb3-Eb4)",
+    "Gm11 (Shell: G3-Bb3-F4 | RH: A4-C5)",
+    "C13 (Shell: C3-E3-Bb3 | RH: D4-A4)",
+    "Fmaj13 (Shell: F3-A3-E4 | RH: G4-D5)",
+    "Dm11 (Shell: D3-F3-C4 | RH: E4-G4)"
+  ],
+  "built_synth_patches": [
+    "01_Fred_Warm_JazzPad (Serum 2)",
+    "01_Pure_Mono_Glide_Sub (Serum 2)",
+    "02_Fred_Breathing_Drop2 (Serum 2)",
+    "03_Fred_Tape_Shell_Pad (Serum 2)"
+  ],
+  "history": [
+    {
+      "date": "2026-11-29",
+      "day_code": "D01",
+      "title": "拆掉左手根音！Rootless A/B Voicing 与 Serum 2 温暖情绪和弦垫",
+      "pdf_drive_id": "1Nf8Bh-f4PsM_GsTiqmAED9qNpieaxIIs"
+    },
+    {
+      "date": "2026-11-30",
+      "day_code": "D02",
+      "title": "Drop 2 开放声部与滤波器泛音呼吸感（Cutoff × Filter Envelope）",
+      "pdf_drive_id": "14Q9q2wsjte_0FFwT1JCGbPg6NfzhMckR"
+    },
+    {
+      "date": "2026-12-01",
+      "day_code": "D03",
+      "title": "Shell Voicing + 顶部张力音（9/11/13）与 LFO 微漂移模拟磁带温度",
+      "pdf_drive_id": "1iCFglD8yChzyGT8cmJFC-p3LJanSIOdv"
+    }
+  ]
+}

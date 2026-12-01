@@ -1,0 +1,287 @@
+{
+  "meta": {
+    "local_date": "2026-12-01",
+    "day_code": "D03",
+    "next_day_code": "D04",
+    "day_num": 3,
+    "module_name": "模块一：钢琴思维重构 × 爵士基础 Voicing × 合成器底层物理",
+    "headline": "【Day 03】极简外壳与磁带体温：Shell Voicing + 顶部张力音 × LFO 模拟微漂移",
+    "key_bpm": "D Minor / F Major · 124 BPM",
+    "duration": "75 分钟",
+    "book_ref": "《合成器音乐创作法》PART 1 技法 14–19（调变①-③、LFO×振荡器/滤波器/音量）&《电子音乐创作法》CH1 模拟染色",
+    "gear_used": "Ableton Live (Max for Live LFO) · Serum 2 · BABY Audio TAIP & Super VHS · Rhodes Anthology · FabFilter Pro-Q 3 · ShaperBox 3"
+  },
+  "learning_bridge": {
+    "prev": "D02：将密集 Rootless 展开为跨手 Drop 2 开放声部，掌握 Serum 2 双滤波器串联、Keytrack 与 Volcano 3 平行呼吸。",
+    "today": "把左手精简至极致 3 音 Shell 核心（1-3-7），右手专注点亮 9/11/13 顶部高光；用 LFO 多维调变 + 磁带饱和赋予合成器活体体温。",
+    "next": "D04：打破三度叠置惯性！学习 McCoy Tyner 四度叠置（Quartal Voicing）× EG 音高打击感与 FM 瞬态 House Stab。"
+  },
+  "fred_vibe": {
+    "core_thesis": "越高级的爵士张力，越不需要堆满十根手指——把左手砍到只剩 1-3-7 三音外壳，右手只点两颗 9/13 高光，再用 LFO 给声音注入微米级磁带呼吸，冰冷的波形就长出了人的体温。",
+    "master_monologue": "前两天我们解决了“低频让位”和“声部宽度”，今天我们要攻克 20 年钢琴手最容易犯的第三个隐形毛病：和弦弹得太“端正”、合成器听起来像“完美塑料”。在 124 BPM 的深夜 Lo-Fi House 与 Fred again.. 式私密情绪曲目里，最抓耳的不是十指齐压的巨无霸和弦，而是「减法到极致的爵士骨骼（Shell Voicing）」加上「有机不稳定的模拟皮肤（LFO 微漂移 + 磁带饱和）」。今天我们围绕同一段 D Minor / F Major 情绪动机 Gm11 → C13 → Fmaj13 → Dm11 走完一条完整主线：左手用极稳的 1-3-7 三音外壳定住调性重力，右手像水彩点睛般只弹 9/11/13 顶部张力；接着用《合成器音乐创作法》技法 14–19 的三大 LFO 调变路由让音高、滤波与音量同时产生微弱呼吸；最后通过 Ableton Max for Live LFO 与 BABY Audio TAIP / Super VHS，把这段 8 小节循环塑造成“像在凌晨两点老式卡带机里缓缓流淌”的唱片级现场。"
+  },
+  "system_map": {
+    "causal_chain": [
+      {"step": "STEP 01 · 极简拆骨", "title": "Shell 1-3-7 + 顶音张力", "desc": "5 音构造 11/13 和弦，留出极简空间", "color": "cobalt"},
+      {"step": "STEP 02 · 频谱分层", "title": "中低外壳 × 高光延伸", "desc": "Sub 守底、Shell 撑腰、RH 9/13 发光", "color": "teal"},
+      {"step": "STEP 03 · 活体调变", "title": "LFO × Pitch / Flt / Amp", "desc": "微漂移模拟电路温度与磁带颤动", "color": "orange"},
+      {"step": "STEP 04 · 磁带律动", "title": "M4L LFO + 124 BPM 摇摆", "desc": "Swing-56 切分配 TAIP 磁带呼吸感", "color": "violet"}
+    ],
+    "spectrum_bands": [
+      {"range": "40–100 Hz", "owner": "Kick + Mono Sub Bass", "role": "124 BPM 心脏脉冲（G1–D2 低频根基）", "color": "cobalt", "pct": 23},
+      {"range": "130–520 Hz", "owner": "LH Shell Core (1-3-7)", "role": "三音骨骼稳固调性，零多余五音拥挤", "color": "teal", "pct": 26},
+      {"range": "520Hz–3kHz", "owner": "RH 9/11/13 + Rhodes 叠层", "role": "爵士色彩高光与 LFO 滤波摇曳主区", "color": "orange", "pct": 28},
+      {"range": "3kHz–12kHz", "owner": "TAIP 磁带空气 + 人声碎片", "role": "12kHz 温柔滚降打造老式胶片暖光", "color": "violet", "pct": 23}
+    ]
+  },
+  "multi_angle_lenses": [
+    {
+      "angle": "🎹 钢琴体感视角",
+      "subtitle": "MINIMAL SHELL & TENSION",
+      "insight": "彻底解放右手！左手用舒适的十度以内三音抓握 `1-3-7` 外壳（`Bb3` 与 `F3` 自动形成换和弦锚点），右手仅用 2–3 根手指轻触高音 `9/11/13`，像在暗夜水面上轻点两颗星光。"
+    },
+    {
+      "angle": "🎼 爵士和声视角",
+      "subtitle": "SHELL + UPPER EXTENSIONS",
+      "insight": "现代爵士的秘密是“**五音可省，三七必留**”。省略了毫无色彩的纯五度后，原本平淡的 `ii-V-I-vi` 瞬间瘦身成 5 音却拥有 `11` 和 `13` 的高级棱角；`C13→Fmaj13` 顶音 `D5` 更纹丝不动串联全曲。"
+    },
+    {
+      "angle": "🔬 声学物理视角",
+      "subtitle": "LFO MODULATION MATRIX",
+      "insight": "对应《合成器音乐创作法》技法 14–19：数字振荡器音高绝对稳定反而“像死水”。给 `Fine Pitch` 加 `0.35 Hz / ±9 cents` 自由运行 LFO，配合 `Chaos` 随机微扰，声波立刻复刻老模拟琴的微相位拍频。"
+    },
+    {
+      "angle": "🎚️ 情绪制作视角",
+      "subtitle": "LO-FI TAPE BREATHING",
+      "insight": "124 BPM 是情绪 House 最深情的呼吸速度。用 `BABY Audio TAIP` 压出磁带软削波，再让 Ableton `M4L LFO` 慢速牵引滤波器与磁带漂移，8 小节像会呼吸的胶片电影缓缓推进。"
+    }
+  ],
+  "harmony": {
+    "topic": "在 D Minor / F Major（124 BPM）中，用左手 3 音 Shell Voicing（1-3-7）搭配右手 2 音顶部张力（9/11/13），实现极简五音构造高级爵士延伸和声",
+    "progression_summary": "Gm11 → C13 → Fmaj13 → Dm11 (D Minor / F Major)",
+    "piano_to_electronic_shift": "钢琴独奏时我们习惯把 `1-3-5-7-9` 塞满手掌追求“饱满”；但在挂满磁带失真与 LFO 调变的电子混音里，**五音（5th）往往是造成中频发泥的隐形冗余**。Shell Voicing 干脆利落地砍掉五音，把 1-3-7 交给左手构筑稳定重心（且全部守在 `C3` 130Hz 以上避免撞击 Sub），再让右手把 9/11/13 延伸音当成独立旋律声部来“歌唱”。",
+    "reharm_tip": "请用「壳—肉分离法」在 3 分钟内推演 12 调：① 先只用左手在 C3–F4 区间连弹四组 1-3-7 外壳（记住 1-b3-b7 与 1-3-b7 之间只降三音半音的规律），同时大声唱出右手顶音线 C5→D5→D5→G4；② 将整套进行下移大二度至 C 大调 / A 小调（Dm11-G13-Cmaj13-Am11）和上移小二度至 Eb 大调（Fm11-Bb13-Ebmaj13-Cm11），立刻感受“只动 5 个音却拥有大乐队色彩”的制作人自由感。"
+  },
+  "chord_voicings": [
+    {
+      "chord": "Gm11 (Shell)",
+      "function": "ii11",
+      "sub_root": "G1",
+      "vl_badge": "① Shell 起手（1-b3-b7）",
+      "lh": ["G3", "Bb3", "F4"],
+      "rh": ["A4", "C5"],
+      "intervals": "LH: 1-b3-b7 | RH: 9-11",
+      "voice_leading": "左手抓牢 `G3-Bb3-F4` 小七外壳，右手 `A4-C5` 轻轻点亮 9 音与 11 音，空灵而微带忧郁。"
+    },
+    {
+      "chord": "C13 (Shell)",
+      "function": "V13",
+      "sub_root": "C2",
+      "vl_badge": "② Bb3 锚点·F4→E3 导音",
+      "lh": ["C3", "E3", "Bb3"],
+      "rh": ["D4", "A4"],
+      "intervals": "LH: 1-3-b7 | RH: 9-13",
+      "voice_leading": "`Bb3` 在左手内声部不动锚定，导音向下落入 `E3`；右手 `D4-A4` 构成空旷纯五度，吐出温暖属十三呼吸。"
+    },
+    {
+      "chord": "Fmaj13 (Shell)",
+      "function": "Imaj13",
+      "sub_root": "F1",
+      "vl_badge": "③ Bb3→A3 解决·D5 延伸",
+      "lh": ["F3", "A3", "E4"],
+      "rh": ["G4", "D5"],
+      "intervals": "LH: 1-3-7 | RH: 9-13",
+      "voice_leading": "`Bb3` 半音滑落 `A3` 完成温暖大调解决；右手 `G4-D5` 继续以纯五度高悬，克制、明亮而不流俗。"
+    },
+    {
+      "chord": "Dm11 (Shell)",
+      "function": "vi11",
+      "sub_root": "D2",
+      "vl_badge": "④ F3 锚定·G4 悬停呼应",
+      "lh": ["D3", "F3", "C4"],
+      "rh": ["E4", "G4"],
+      "intervals": "LH: 1-b3-b7 | RH: 9-11",
+      "voice_leading": "左手 `F3` 成为不动锚点，平滑收束至主小调 `Dm11`；右手 `E4-G4` 承接前一个和弦的 `G4`，夜色回环浑然天成。"
+    }
+  ],
+  "pitfalls": [
+    {
+      "mistake": "20 年琴手下意识把 5 音（D4/G3/C4）也塞进右手，导致高音区变成笨重五音大块和弦",
+      "fix": "严格执行“**每手只按目标音**”纪律：左手绝不超过 3 音（`1-3-7`），右手只弹 2 音（`9-11` 或 `9-13`）。删掉纯五度后，哪怕套上浓重磁带失真依然通透如水。"
+    },
+    {
+      "mistake": "LFO 调变深度拧太猛（Pitch > ±25 cents），导致爵士 9/13 延伸音听起来严重走音发晕",
+      "fix": "高阶爵士和弦音程精微，LFO 调音高必须控制在 `±6 到 ±10 cents` 的“微米级体温区”，速率用 `0.3–0.45 Hz` 非整数自由运行，才会有高级模拟温感而非廉价跑调。"
+    }
+  ],
+  "synth_diagram": {
+    "patch_name": "Fred Tape Shell Pad（LFO 三维活体调变）",
+    "signal_nodes": [
+      {"name": "OSC A", "detail": "Juno Saw · Uni 3", "sub": "Detune 0.08 · PW 42%"},
+      {"name": "OSC B", "detail": "Analog Tri · +1 Oct", "sub": "Level 32% · Warm Glow"},
+      {"name": "FILTER 1", "detail": "MG Low 18 · 780Hz", "sub": "Res 14% · Drive 16%"},
+      {"name": "TAPE FX", "detail": "TAIP + Super VHS", "sub": "Pro-Q3 HPF 125Hz"}
+    ],
+    "mod_routes": [
+      {"src": "LFO 1 (0.35Hz)", "dst": "OSC A & B Fine Pitch", "amt": "±9 cents（自由运行，模拟磁带 Wow 摇晃）"},
+      {"src": "LFO 2 (1/2 Tri)", "dst": "Filter 1 Cutoff", "amt": "+18%（跨拍慢速泛音呼吸，技法 18）"},
+      {"src": "LFO 3 (1/4 Sin)", "dst": "Global Amp / Pan", "amt": "±8%（极细微颤音与声场摆动，技法 19）"},
+      {"src": "Chaos 1 (Slow)", "dst": "LFO 1 Rate + WT", "amt": "+12%（打破机械周期，模拟随机漂移）"}
+    ],
+    "amp_env": {"a": 14, "d": 520, "s": 68, "r": 580},
+    "flt_env": {"a": 32, "d": 680, "s": 28, "r": 460},
+    "filter_curve": {"cutoff_hz": "780 Hz", "slope": "18 dB/oct", "res": "14%", "hpf_hz": "125 Hz"}
+  },
+  "synth_lab": {
+    "book_principle": "《合成器音乐创作法》PART 1 技法 14–19 揭示了让电子乐器“活过来”的终极开关——LFO（低频振荡器）周期性调变。人耳几乎听不见的 0.3–4 Hz 慢速波，只要分别接上振荡器音高（技法 17：模拟老琴漂移）、滤波器截频（技法 18：音色亮度摇曳）与振幅音量（技法 19：柔和颤音呼吸），静态波形立刻拥有类似管弦乐手揉弦与磁带老化的生命质感。",
+    "patch_goal": "从 Serum 2 Init 构建极简聚焦的 3-Unison 暖底锯齿音色来精准承托 5 音 Shell Voicing，并用三条克制的 LFO 与 Chaos 路由复刻出老式模拟磁带的微漂移呼吸。",
+    "piano_synth_analogies": [
+      {"piano": "老立式钢琴轻微不准泛音", "synth": "LFO 1 → Fine Pitch (±9ct)", "meaning": "每根琴弦微小的拍频差异，用 0.35Hz 慢速双极 LFO 模拟温暖有机颤动"},
+      {"piano": "演奏者身体随乐句前后晃动", "synth": "LFO 2 → Filter Cutoff", "meaning": "1/2 小节慢速三角波让 780Hz 低通轻柔开合，和弦长音不再呆滞"},
+      {"piano": "弦乐揉弦与指尖轻重呼吸", "synth": "LFO 3 → Amp / Pan (±8%)", "meaning": "极低深度的音量与声像微摆，让持续和弦在耳机里像空气般流动"},
+      {"piano": "木头与空气随温度细微形变", "synth": "Chaos 1 → Rate & WT Pos", "meaning": "防止 LFO 变成可预测的机器节拍，每次击键都有独一无二的模拟细节"}
+    ],
+    "serum2_params": [
+      {
+        "module": "OSC A",
+        "param": "聚焦温暖外壳波形",
+        "value": "Analog Saw · Unison 3 · Detune 0.08",
+        "why": "只开 3 声部与 0.08 超低失谐，确保左手 `1-3-7` Shell 轮廓紧实清晰、绝不糊成一团。"
+      },
+      {
+        "module": "OSC B",
+        "param": "高八度星光延伸层",
+        "value": "Basic Shapes (Triangle) · Oct +1 · 32%",
+        "why": "专门为右手 `9/11/13` 顶部张力音增添温暖玻璃质感，避免和左手抢中低频。"
+      },
+      {
+        "module": "FILTER 1 & ENV",
+        "param": "丝滑模拟低通",
+        "value": "MG Low 18 · 780Hz · Res 14% · Drive 16%",
+        "why": "780Hz 比 D02 稍亮，完整保留右手 `D5/C5` 的 11/13 音色彩，同时切掉刺耳数字毛刺。"
+      },
+      {
+        "module": "LFO 1 (Free Hz)",
+        "param": "磁带音高微漂移",
+        "value": "Sine · Free 0.35Hz → Master Tune ±9ct",
+        "why": "对应技法 17：不绑定 BPM 自由运行，制造复古模拟合成器与卡带机标志性的温度。"
+      },
+      {
+        "module": "LFO 2 & LFO 3",
+        "param": "滤波与音量呼吸",
+        "value": "LFO2(1/2)→Cut +18%；LFO3(1/4)→Amp ±8%",
+        "why": "对应技法 18–19：一个控制明暗波浪、一个控制隐形脉搏，共同织出“活体和弦”质感。"
+      },
+      {
+        "module": "CHAOS + SUB",
+        "param": "有机随机 + 稳固 Sub",
+        "value": "Chaos→LFO1 Rate +12%；Sub Sine+Sat(18%)",
+        "why": "Chaos 让漂移不呆板；独立 Sub 演奏 `G1→C2→F1→D2`，与上方 Shell 外壳天衣无缝咬合。"
+      }
+    ],
+    "vst_layering": [
+      {
+        "plugin": "BABY Audio TAIP",
+        "role": "挂在 Serum 2 之后：`Drive 22%`、`Glue 25%`、`Presence -1.5dB`、`Mix 38%`，用真实磁带非线性饱和吃掉数字尖峰。"
+      },
+      {
+        "plugin": "BABY Audio Super VHS",
+        "role": "仅开 `Drift 24%` + `Heat 15%` + `Wash 16%`（Mix 20%），瞬间赋予 124 BPM 和弦浓浓的伦敦地下 VHS 胶片记忆感。"
+      },
+      {
+        "plugin": "Rhodes Anthology",
+        "role": "以 -9dB 轻叠在右侧通道（Pro-Q 3 高通 `320Hz`），只捕捉你右手 `9/11/13` 旋律音的真实音叉敲击瞬态。"
+      },
+      {
+        "plugin": "FabFilter Pro-Q 3 + ValhallaVintageVerb",
+        "role": "Pro-Q 3 在总线 `125Hz` 切净低频并在 `11kHz` 轻滚降模仿老磁带高频衰减；Send 轨送入 `2.4s` 1980s Hall 空间。"
+      }
+    ]
+  },
+  "ableton_groove": {
+    "title": "Ableton Live 8 小节 Lo-Fi House 呼吸能量弧 × 16-Step 微偏移网格",
+    "bpm_swing": "124 BPM · Groove: MPC 16 Swing-56",
+    "sidechain_steps": [1, 5, 9, 13],
+    "energy_arc": [
+      {"bar": "Bar 1–2", "label": "极简 Shell 钢琴 + TAIP 磁带底噪私语", "lvl": 32},
+      {"bar": "Bar 3–4", "label": "M4L LFO 打开漂移 + Sub G1–D2 沉入", "lvl": 60},
+      {"bar": "Bar 5–6", "label": "124 BPM 尘埃鼓组进入 + ShaperBox 呼吸", "lvl": 90},
+      {"bar": "Bar 7–8", "label": "Dm11 顶音 G4 悬停 + 磁带 Wash 柔顺回落", "lvl": 74}
+    ],
+    "tracks": [
+      {"name": "1. Dusty Kick (4/4)", "color": "navy", "steps": [1, 5, 9, 13], "accents": [1, 5, 9, 13], "offset": "0ms (温暖软底鼓)"},
+      {"name": "2. Rim / Lo-Fi Snare", "color": "coral", "steps": [5, 13], "accents": [5, 13], "offset": "+10ms (松弛后坐)"},
+      {"name": "3. Tape Hi-Hat", "color": "teal", "steps": [2, 3, 6, 7, 10, 11, 14, 15], "accents": [3, 7, 11, 15], "offset": "+14ms (Swing-56)"},
+      {"name": "4. Shell Pad + TAIP", "color": "orange", "steps": [1, 4, 7, 11, 14], "accents": [1, 7, 14], "offset": "+8ms (切分呼应)"},
+      {"name": "5. Mono Sub Bass", "color": "cobalt", "steps": [1, 7, 11, 15], "accents": [1, 11], "offset": "38ms Glide 滑音"},
+      {"name": "6. Vocal / VHS Air", "color": "violet", "steps": [4, 12], "accents": [4], "offset": "+12ms (胶片气口)"}
+    ]
+  },
+  "ableton_lab": {
+    "session_goal": "在 Ableton Live 124 BPM 下，将今日的 5 音 Shell Voicing 与 Serum 2 磁带音色编织成一条会随着 Max for Live LFO 自主呼吸的 8 小节 Lo-Fi House 情绪工程。",
+    "steps": [
+      {
+        "title": "极简切分弹录（留住“呼吸的空隙”）",
+        "detail": "124 BPM 下用键盘弹录 `Gm11 → C13 → Fmaj13 → Dm11`：左手稳按 `1-3-7` 外壳长音，右手把 `9/11/13` 错拍点在步进 `1、4、7、11、14`，体验少音符却极强的爵士律动切分。"
+      },
+      {
+        "title": "挂载 Max for Live LFO 统筹多插件有机漂移",
+        "detail": "从 Ableton `Audio Effects → Modulators → LFO` 拖入两枚 M4L LFO：第一枚设为 `0.18 Hz Sine` 映射到 `TAIP Drive`（15%–28%）与 `Serum Cutoff`（680–960Hz）；第二枚设为 `Random/Smooth` 微调 `Super VHS Drift`。"
+      },
+      {
+        "title": "124 BPM 尘埃鼓组与 +10ms 人性错拍",
+        "detail": "挑选温暖低沉的软瞬态 Kick（可在 `Pro-Q 3` 切去 4kHz 以上塑料敲击声）铺在 `[1, 5, 9, 13]`；将 Rim/Snare 轨道延迟设 `+10ms`，Hi-Hat 载入 `MPC 16 Swing-56.agr`。"
+      },
+      {
+        "title": "ShaperBox 3 温柔 45% 深度胶片侧链",
+        "detail": "Lo-Fi House 的侧链切忌像 Festival EDM 那样抽水过猛！在 Chords Bus 挂 ShaperBox 3 设 Kick MIDI 触发、Mix 降至 `45%`、平滑释放 180ms，让和弦像水面轻晃般呼吸。"
+      },
+      {
+        "title": "叠加 8 小节磁带 Wash-Out 情绪收束",
+        "detail": "在 Bar 7–8 末端，录制 `ValhallaVintageVerb` Send 推高与 `Pro-Q 3` 高切降到 `1.2kHz` 的过渡，让 `Dm11` 顶音 `G4` 在温暖磁带云雾中回环接回第 1 小节。"
+      }
+    ],
+    "mix_tip": "联动《电子音乐创作法》CH1 模拟染色原则：现代数码音频之所以容易显得“冷硬刺耳”，是因为高频响应直冲 20kHz 毫无阻尼。挂上 BABY Audio TAIP 后再用 Pro-Q 3 于 11–13kHz 做一条温柔的 12dB/oct 低通滚降，瞬间腾出通透暗夜感，也让高音 9/13 延伸音听起来贵如百万模拟合成器。"
+  },
+  "ab_experiments": [
+    {
+      "name": "实验 A｜繁重五音全按 vs 极简 Shell + 顶音",
+      "state_a": "双手按满 7–8 音 + 加上五音并过 TAIP 失真",
+      "state_b": "严守 3 音 Shell (LH) + 2 音 9/13 (RH) + TAIP",
+      "listen_for": "对比经过磁带饱和后的清晰度：A 状态中频互调发糊、鼓组被淹没；B 状态每个延伸音都在空气中清晰发光。"
+    },
+    {
+      "name": "实验 B｜死水静态数字波 vs 三维 LFO 磁带呼吸",
+      "state_a": "关掉 Serum LFO 1–3 + 关 M4L LFO + 关 Super VHS",
+      "state_b": "开启 ±9ct 音高漂移 + 滤波/音量 LFO + TAIP/VHS",
+      "listen_for": "连续听 8 小节循环：听 B 状态如何仅靠微米级不稳定感，把同一段 MIDI 变成百听不厌的深夜唱片。"
+    }
+  ],
+  "skill_axes": [
+    {"name": "爵士和弦 Voicing", "prev_score": 59, "curr_score": 66},
+    {"name": "声部导进与重配", "prev_score": 54, "curr_score": 61},
+    {"name": "Serum 2 合成设计", "prev_score": 43, "curr_score": 52},
+    {"name": "Ableton 律动编曲", "prev_score": 44, "curr_score": 51},
+    {"name": "情绪采样与人声", "prev_score": 30, "curr_score": 34},
+    {"name": "低频与空间混音", "prev_score": 38, "curr_score": 45}
+  ],
+  "practice_blocks": [
+    {"duration": "15 分钟", "stage": "阶段 1｜Shell 1-3-7 与顶音分离练", "task": "脱离 DAW，左手只弹 1-3-7 外壳、右手单独轻弹 9/11/13 并唱出顶音旋律，在 F/C/Eb 三调流畅循环。"},
+    {"duration": "20 分钟", "stage": "阶段 2｜LFO 三大调变盲拧实验", "task": "在 Serum 2 接通 LFO→Pitch/Cutoff/Amp 三条路由，实测 8ct 与 30ct 临界感并保存个人预设。"},
+    {"duration": "25 分钟", "stage": "阶段 3｜124 BPM 磁带工程装配", "task": "搭建 M4L LFO + TAIP + Super VHS 链条与 Swing-56 鼓组，完成实验 A/B 对照与 8 小节录音。"},
+    {"duration": "15 分钟", "stage": "阶段 4｜原创 Shell 变体创作", "task": "保留今日磁带音色，自创一组 D 小调 Shell 进行（如 Dm11-Bbmaj13-Gm11-A7），即兴弹录并导出 WAV。"}
+  ],
+  "practice": {
+    "checklist": [
+      "能脱离乐谱在 124 BPM 下以极简 5 音（3+2）连弹 `Gm11 → C13 → Fmaj13 → Dm11` 并移调至 C/Eb 调",
+      "已亲耳完成「实验 A（繁重全按 vs 极简 Shell 过磁带饱和）」，彻底摆脱五音冗余习惯",
+      "已在 Serum 2 亲手接入 `LFO 1–3` 与 `Chaos` 路由，并另存预设 `03_Fred_Tape_Shell_Pad`",
+      "已完成「实验 B」，用耳朵精准捕捉 `±9 cents` 微漂移与 `±25 cents` 跑调之间的美学临界点",
+      "已在 Ableton 用 `Max for Live LFO` 联动 `TAIP / Super VHS` 与 Swing-56 完成 8 小节 Lo-Fi House Demo",
+      "已导出今日 8 小节标准工程与 1 条原创 Shell Voicing 变体 WAV 归档"
+    ],
+    "quiz": "为什么当我们要给和弦挂上 `BABY Audio TAIP` 磁带饱和或失真效果器时，把饱满的 7 音钢琴大块和弦减法成今天的 5 音「Shell (1-3-7) + 9/13」反而听起来更高级、更宏大？",
+    "quiz_hint": "非线性饱和/失真插件会让输入信号的所有频率两两交叉产生**互调失真（IMD）**。和弦内音符越多（尤其保留了与主音/三音共振强烈的五音和重复八度），交叉产生的杂乱和差频就越浑浊；而 Shell Voicing 仅保留决定调性与功能的 `1-3-7` 骨感三角，再把 `9/11/13` 置于高音区，经磁带饱和产生的新泛音恰恰会自然填满空隙，听感既温暖饱满又清澈无比。",
+    "next_preview": "【Day 04｜Quartal Voicing（四度叠置和弦）× EG 音高打击感与 House 经典 Stab】今天我们把三度和弦做到了极致减法与磁带呼吸；明天我们将迎来和声思维的第一次彻底“破界”——学习 McCoy Tyner 与 Bill Evans 传奇的《So What》四度叠置和弦，并结合《合成器音乐创作法》技法 20–25 的 Pitch Envelope 敲击感与 OSC FM 调制，打造极具穿透力的 Deep House / UKG Stab！"
+  }
+}
