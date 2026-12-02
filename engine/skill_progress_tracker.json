@@ -1,49 +1,49 @@
 {
   "version": "1.0",
-  "last_updated": "2026-12-01",
-  "total_days_completed": 3,
+  "last_updated": "2026-12-02",
+  "total_days_completed": 4,
   "skill_axes": [
     {
       "id": "jazz_voicing",
       "name": "爵士和弦 Voicing",
-      "prev_score": 59,
-      "curr_score": 66,
-      "note": "掌握 D Minor / F Major 极简 3 音 Shell 外壳（1-3-7）+ 右手 2 音 9/11/13 顶部高光（Gm11-C13-Fmaj13-Dm11）"
+      "prev_score": 66,
+      "curr_score": 73,
+      "note": "掌握 McCoy Tyner / Bill Evans《So What》4-4-4-3 四度叠置与纯四度平行抓手（Gm11-Am11-Cm11-Dm11）"
     },
     {
       "id": "voice_leading",
       "name": "声部导进与重配",
-      "prev_score": 54,
-      "curr_score": 61,
-      "note": "完成五音彻底减法与 Bb3/F3 锚点导进，理解壳—肉分离法跨调推演"
+      "prev_score": 61,
+      "curr_score": 67,
+      "note": "打通 G Dorian 四度平行平移（Quartal Planing）与 E5→Eb5 模态色彩折返"
     },
     {
       "id": "synth_design",
       "name": "Serum 2 / 合成设计",
-      "prev_score": 43,
-      "curr_score": 52,
-      "note": "吃透《合成器音乐创作法》技法 14-19，打通 LFO→Fine Pitch (±9ct)/Cutoff/Amp 与 Chaos 有机漂移"
+      "prev_score": 52,
+      "curr_score": 61,
+      "note": "掌握《合成器音乐创作法》技法 20–25：18ms Pitch Env 敲击瞬态 + OSC A→B 16% FM + Roland JUNO-106 Chorus 叠层"
     },
     {
       "id": "ableton_groove",
       "name": "Ableton 律动与编曲",
-      "prev_score": 44,
-      "curr_score": 51,
-      "note": "构建 124 BPM Lo-Fi House 切分律动，用 Max for Live LFO 联动 TAIP/Super VHS 呼吸"
+      "prev_score": 51,
+      "curr_score": 59,
+      "note": "完成 130 BPM Deep House/UKG 切分律动，掌握 Resampling 进 Simpler Slice Gate 演奏"
     },
     {
       "id": "vocal_sampling",
       "name": "情绪采样与人声切片",
-      "prev_score": 30,
-      "curr_score": 34,
-      "note": "通过磁带 Wash 气口与 11-13kHz 滚降营造胶片人声空气留白"
+      "prev_score": 34,
+      "curr_score": 40,
+      "note": "学会把含混响和弦重采样进 Simpler 做硬件式 Gate 截断与 Bar 8 倒放 Swell"
     },
     {
       "id": "mix_space",
       "name": "低频与空间混音",
-      "prev_score": 38,
-      "curr_score": 45,
-      "note": "掌握极简 5 音降低 TAIP 磁带互调失真（IMD）纪律与 125Hz 高通 + 12kHz 温柔模拟滚降"
+      "prev_score": 45,
+      "curr_score": 52,
+      "note": "利用 Simpler 音频截断消除混响尾音堆积 + 135Hz HPF 与 Kick(G1)/Sub 错拍互补"
     }
   ],
   "mastered_voicings": [
@@ -57,13 +57,18 @@
     "Gm11 (Shell: G3-Bb3-F4 | RH: A4-C5)",
     "C13 (Shell: C3-E3-Bb3 | RH: D4-A4)",
     "Fmaj13 (Shell: F3-A3-E4 | RH: G4-D5)",
-    "Dm11 (Shell: D3-F3-C4 | RH: E4-G4)"
+    "Dm11 (Shell: D3-F3-C4 | RH: E4-G4)",
+    "Gm11 (So What Quartal: G3-C4-F4 | RH: Bb4-D5)",
+    "Am11 (Dorian Quartal: A3-D4-G4 | RH: C5-E5)",
+    "Cm11 (Pure Quartal: G3-C4-F4 | RH: Bb4-Eb5)",
+    "Dm11 (Pure Quartal: A3-D4-G4 | RH: C5-F5)"
   ],
   "built_synth_patches": [
     "01_Fred_Warm_JazzPad (Serum 2)",
     "01_Pure_Mono_Glide_Sub (Serum 2)",
     "02_Fred_Breathing_Drop2 (Serum 2)",
-    "03_Fred_Tape_Shell_Pad (Serum 2)"
+    "03_Fred_Tape_Shell_Pad (Serum 2)",
+    "04_Quartal_FM_Stab (Serum 2 + JUNO-106)"
   ],
   "history": [
     {
@@ -83,6 +88,11 @@
       "day_code": "D03",
       "title": "Shell Voicing + 顶部张力音（9/11/13）与 LFO 微漂移模拟磁带温度",
       "pdf_drive_id": "1iCFglD8yChzyGT8cmJFC-p3LJanSIOdv"
+    },
+    {
+      "date": "2026-12-02",
+      "day_code": "D04",
+      "title": "Quartal Voicing（四度叠置和弦）× EG 音高打击感与 House 经典 Stab"
     }
   ]
 }

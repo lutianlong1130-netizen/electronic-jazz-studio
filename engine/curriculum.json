@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "current_lesson_index": 3,
+  "current_lesson_index": 4,
   "completed_lessons": [
     {
       "id": "D01",
@@ -16,6 +16,11 @@
       "id": "D03",
       "date": "2026-12-01",
       "title": "Shell Voicing + 顶部张力音（9/11/13）与 LFO 微漂移模拟磁带温度"
+    },
+    {
+      "id": "D04",
+      "date": "2026-12-02",
+      "title": "Quartal Voicing（四度叠置和弦）× EG 音高打击感与 House 经典 Stab"
     }
   ],
   "modules": [

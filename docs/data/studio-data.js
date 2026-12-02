@@ -1,7 +1,584 @@
 window.STUDIO_DATA = {
-  "built_at_utc": "2026-12-01T07:45:35Z",
-  "lesson_count": 3,
+  "built_at_utc": "2026-12-02T03:04:01Z",
+  "lesson_count": 4,
   "lessons": [
+    {
+      "meta": {
+        "local_date": "2026-12-02",
+        "day_code": "D04",
+        "next_day_code": "D05",
+        "day_num": 4,
+        "module_name": "模块一：钢琴思维重构 × 爵士基础 Voicing × 合成器底层物理",
+        "headline": "【Day 04】打破三度惯性：Quartal 四度叠置和弦 × EG 音高打击感与 House 经典 Stab",
+        "key_bpm": "G Minor / G Dorian · 130 BPM",
+        "duration": "75 分钟",
+        "book_ref": "《合成器音乐创作法》PART 1 技法 20–25（EG×振荡器音高、Sync/FM/Ring、音色设计定理）&《电子音乐创作法》CH1 瞬态存在感",
+        "gear_used": "Ableton Live (Resampling + Simpler) · Serum 2 · Roland Cloud JUNO-106 · FabFilter Pro-Q 3 · ShaperBox 3 · ValhallaVintageVerb"
+      },
+      "learning_bridge": {
+        "prev": "D03：极简 3 音 Shell 外壳（1-3-7）+ 顶部 9/13 高光，打通 LFO 三维微漂移与 BABY Audio TAIP 磁带呼吸。",
+        "today": "彻底打破 20 年传统三度叠置肌肉记忆！用 McCoy Tyner / Bill Evans《So What》四度叠置和弦消除甜腻感，结合 Pitch Env 瞬态敲击与 OSC A→B FM 捏出穿透舞池的 House Stab，并 Resampling 进 Simpler 切分演奏。",
+        "next": "D05：Neo-Soul / Robert Glasper 平行滑移与 Fred again.. 核心人声采样情绪切片（Eb Major / C Minor · 134 BPM）。"
+      },
+      "fred_vibe": {
+        "core_thesis": "传统三度叠置是钢琴沙龙的礼貌叙事，而四度叠置（Quartal）加上毫秒级音高包络敲击，才是直接劈开夜店空气的现代电子刀锋。",
+        "master_monologue": "前三课我们先后拆掉了左手根音、拉开了 Drop 2 宽度、减出了极简 Shell 呼吸。但只要你的手指还习惯性地按“三度—三度”往上堆，弹出来的和弦就永远带着一股可预测的“教科书甜味”。从 Kerri Chandler、Disclosure 到 Fred again..，舞池里最让人起鸡皮疙瘩的 Deep House / UKG Stab 几乎都藏着同一个爵士核武器——McCoy Tyner 与 Bill Evans 在《So What》里定型的「四度叠置和声（Quartal Voicing）」。今天我们围绕同一条 G Minor / Dorian 4 小节情绪主线（Gm11 → Am11 → Cm11 → Dm11，130 BPM）打通全链路：先用“三纯四 + 一大三”抓手几何让双手平行滑移；再运用《合成器音乐创作法》技法 20–25，用超短 Pitch Envelope 敲出如木槌撞击般的打击瞬态，叠入微克制 FM 旁频与 Roland JUNO-106 经典合唱；最后把这组声响重采样（Resampling）成一段单音音频拖进 Ableton Simpler，像打爵士鼓一样切分敲出极具律动张力的 8 小节能量弧。"
+      },
+      "system_map": {
+        "causal_chain": [
+          {
+            "step": "STEP 01 · 和声破界",
+            "title": "So What 四度叠置",
+            "desc": "4-4-4-3 几何抓手，平行平移零解决感",
+            "color": "cobalt"
+          },
+          {
+            "step": "STEP 02 · 频谱让位",
+            "title": "瞬态让道 × 低频留白",
+            "desc": "135Hz 高通清场，Pitch 瞬态卡在 1.5–4kHz",
+            "color": "teal"
+          },
+          {
+            "step": "STEP 03 · 合成塑形",
+            "title": "Pitch EG + 克制 FM",
+            "desc": "技法 20–25：敲击起音与 JUNO 合唱厚度",
+            "color": "orange"
+          },
+          {
+            "step": "STEP 04 · 重采样切分",
+            "title": "Resample → Simpler",
+            "desc": "音频截断消除尾音打架，Swing-58 舞动",
+            "color": "violet"
+          }
+        ],
+        "spectrum_bands": [
+          {
+            "range": "45–105 Hz",
+            "owner": "Kick + Mono Sub Bass",
+            "role": "130 BPM 重心（G1–A1–C2–D2 纯正弦脉冲）",
+            "color": "cobalt",
+            "pct": 24
+          },
+          {
+            "range": "135–650 Hz",
+            "owner": "LH 四度底座 + JUNO Chorus",
+            "role": "空旷纯四度躯干，严防三度甜腻与拥挤",
+            "color": "teal",
+            "pct": 25
+          },
+          {
+            "range": "650Hz–4kHz",
+            "owner": "Pitch Env 敲击 + FM 金属旁频",
+            "role": "Stab 破开鼓组的木质/玻璃打击感主阵地",
+            "color": "orange",
+            "pct": 30
+          },
+          {
+            "range": "4kHz–14kHz",
+            "owner": "UKG Hat + Stab 短混响尾音",
+            "role": "Simpler 利落截断留出的空气呼吸窗口",
+            "color": "violet",
+            "pct": 21
+          }
+        ]
+      },
+      "multi_angle_lenses": [
+        {
+          "angle": "🎹 钢琴体感视角",
+          "subtitle": "QUARTAL HAND GEOMETRY",
+          "insight": "把你的手掌想象成一把固定间距的“四度卡尺”：`G3-C4-F4` 三指全部是等距纯四度，右手只搭 `Bb4-D5`。从 `Gm11` 到 `Am11` 五根手指甚至不用换指型，直接**同构平行向右平移一格**，爽感堪比钢琴家的无脑滑翔！"
+        },
+        {
+          "angle": "🎼 爵士和声视角",
+          "subtitle": "MODAL & QUARTAL AMBIGUITY",
+          "insight": "四度叠置最迷人的特质是「功能模糊（Tonal Ambiguity）」：同一把 `G3-C4-F4-Bb4-D5` 在 `G1` 上是冷峻的 `Gm11`，在 `Eb2` 上是璀璨的 `Ebmaj13`。它彻底消解了传统导音逼迫解决的俗套，赋予电子乐无止境的催眠流动感。"
+        },
+        {
+          "angle": "🔬 声学物理视角",
+          "subtitle": "PITCH EG & FM SIDEBANDS",
+          "insight": "对应《合成器音乐创作法》技法 20–25：敲击乐的“打击感”本质上是起音前 `15–22ms` 内的音高极速下坠（`Pitch Env +12 st`）。再让 OSC A 轻度 FM 调制 OSC B（仅 `14–18%`），瞬间在纯四度泛音柱上擦出如电钢钟片般的非整数谐波光泽。"
+        },
+        {
+          "angle": "🎚️ 情绪制作视角",
+          "subtitle": "RESAMPLED UKG STAB ARC",
+          "insight": "为什么真实唱片里的 House Stab 听起来像一个整体乐器、收放极其干脆？秘诀就是 **Resampling（重采样）**：把叠了 JUNO 合唱与混响的单个四度和弦录成音频，再丢进 Simpler 用 Gate 截断尾音，每一击都像心脏急停后的爆发！"
+        }
+      ],
+      "harmony": {
+        "topic": "在 G Minor / G Dorian（130 BPM）中掌握 McCoy Tyner 纯四度与 Bill Evans《So What》4-4-4-3 排列，用模态平行平移（Quartal Planing）替代传统大小调进行",
+        "progression_summary": "Gm11 (So What) → Am11 (Dorian Shift) → Cm11 (Pure Quartal) → Dm11 (Quartal Turnaround)",
+        "piano_to_electronic_shift": "20 年传统钢琴训练把“大三度+小三度”刻进了你的脊髓：遇到小和弦就想弹 `1-b3-5-b7`，遇到属和弦就想凑 `3-7` 解决。但在现代 Deep House 与 UKG 中，三度堆叠往往显得“太像芭蕾伴奏或流行情歌”。当你改用等距纯四度（`+5` 半音）纵向撑开声部，每个音之间拥有极宽的声学呼吸隙，哪怕全部音符同时经由短促 Stab 包络与饱和插件重击，依然冷冽、高级、绝不发浑。",
+        "reharm_tip": "请用「四度卡尺平行移调法」练透 12 调：① 左手固定按死 `1-4-b7`（三根音全隔纯四度：如 `G3-C4-F4`），闭眼在 G Dorian 音阶上上下连续平移（`G-C-F` → `A-D-G` → `Bb-Eb-A` → `C-F-Bb`），感受手腕如铁轨般稳定；② 在 C、F、Bb、Eb 四个常用舞曲小调上重复 4 小节循环 `i11 → ii11 → iv11 → v11`；③ 故意在 Bar 3 把顶音从 `E5` 半音滑落到 `Eb5`，用耳朵记住 Dorian 变 Aeolian 那一瞬间的催泪转折！"
+      },
+      "chord_voicings": [
+        {
+          "chord": "Gm11 (So What)",
+          "function": "i11",
+          "sub_root": "G1",
+          "vl_badge": "① 经典 4-4-4-3 起手",
+          "lh": [
+            "G3",
+            "C4",
+            "F4"
+          ],
+          "rh": [
+            "Bb4",
+            "D5"
+          ],
+          "intervals": "LH: 1-11-b7 (P4+P4) | RH: b3-5 (P4+M3)",
+          "voice_leading": "正宗 Bill Evans《So What》排列！左手三音纯四度扎根，右手 `Bb4-D5` 补上唯一的大三度，冷峻又有都市温度。"
+        },
+        {
+          "chord": "Am11 (Dorian Shift)",
+          "function": "ii11",
+          "sub_root": "A1",
+          "vl_badge": "② 同构平行上移（Dorian 亮色）",
+          "lh": [
+            "A3",
+            "D4",
+            "G4"
+          ],
+          "rh": [
+            "C5",
+            "E5"
+          ],
+          "intervals": "LH: 1-11-b7 (P4+P4) | RH: b3-5 (P4+M3)",
+          "voice_leading": "五根手指指型零变化，整体沿 G Dorian 音阶平行上移！顶音 `E5`（G 调大六度）释放标志性摩登 Deep House 亮光。"
+        },
+        {
+          "chord": "Cm11 (Pure Quartal)",
+          "function": "iv11",
+          "sub_root": "C2",
+          "vl_badge": "③ E5→Eb5 催泪全四度",
+          "lh": [
+            "G3",
+            "C4",
+            "F4"
+          ],
+          "rh": [
+            "Bb4",
+            "Eb5"
+          ],
+          "intervals": "LH: 5-1-11 (P4+P4) | RH: b7-b3 (P4+P4)",
+          "voice_leading": "左手回到 `G3-C4-F4` 锚点，右手顶音 `E5→Eb5` 半音折返！全和弦变成连续 4 个纯四度叠置，瞬间从明亮 Dorian 坠入深情小调。"
+        },
+        {
+          "chord": "Dm11 (Quartal Turnaround)",
+          "function": "v11",
+          "sub_root": "D2",
+          "vl_badge": "④ 4-4-4-4 悬停回环",
+          "lh": [
+            "A3",
+            "D4",
+            "G4"
+          ],
+          "rh": [
+            "C5",
+            "F5"
+          ],
+          "intervals": "LH: 5-1-11 (P4+P4) | RH: b7-b3 (P4+P4)",
+          "voice_leading": "同样保持 McCoy Tyner 纯四度卡尺上移一格；顶音 `F5` 在循环回 `Gm11` 时自然滑落 `D5`，毫无俗套终止式压迫。"
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "20 年钢琴听觉惯性：嫌四度“太悬、不像大小三和弦稳”，下意识往中间补进三度导致和弦发糊",
+          "fix": "在 House Stab 语境下，**“悬而未决的空旷感”恰恰是高级感来源**！请忍住不补任何多余三度，让 `Sub Bass (G1)` 独自去定义调性归属，上方严格保持四度卡尺。"
+        },
+        {
+          "mistake": "像弹管风琴或 Pad 一样按死 Stab 长音，且 FM 调制拧太深（>45%）",
+          "fix": "Stab 的灵魂在于“短促瞬态 + 截断留白”。Amp Env Sustain 必须低于 `18%`、FM Index 严控在 `14%–18%` 仅给起音加一层玻璃脆响，超过 `40%` 会变成刺耳金属噪音把四度和弦撕碎。"
+        }
+      ],
+      "synth_diagram": {
+        "patch_name": "Quartal FM House Stab（技法 20–25 瞬态雕塑）",
+        "signal_nodes": [
+          {
+            "name": "OSC A (Mod)",
+            "detail": "Basic Saw · Uni 3",
+            "sub": "Detune 0.09 · WT +14%"
+          },
+          {
+            "name": "OSC B (Car)",
+            "detail": "FM from A (16%)",
+            "sub": "Oct +1 · Glassy Harm"
+          },
+          {
+            "name": "FILTER 1",
+            "detail": "MG Low 24 · 420Hz",
+            "sub": "Res 22% · Drive 18%"
+          },
+          {
+            "name": "CHORUS + FX",
+            "detail": "JUNO-106 + Pro-Q3",
+            "sub": "HPF 135Hz · Short Hall"
+          }
+        ],
+        "mod_routes": [
+          {
+            "src": "ENV 3 (18ms)",
+            "dst": "Master Coarse Pitch",
+            "amt": "+12 semitones（技法 20：毫秒级木槌打击瞬态）"
+          },
+          {
+            "src": "ENV 2 (190ms)",
+            "dst": "Filter 1 Cutoff",
+            "amt": "+64%（420Hz 瞬间扫开至 3.8kHz 再利落关门）"
+          },
+          {
+            "src": "ENV 2 (120ms)",
+            "dst": "OSC B Warp (FM)",
+            "amt": "+16%（仅起音瞬间产生清脆 FM 泛音闪烁）"
+          },
+          {
+            "src": "Macro 1",
+            "dst": "Filter Decay + Verb",
+            "amt": "控制 Stab 从“干脆鼓点”变身“浩瀚暗涌”"
+          }
+        ],
+        "amp_env": {
+          "a": 1,
+          "d": 210,
+          "s": 12,
+          "r": 140
+        },
+        "flt_env": {
+          "a": 1,
+          "d": 185,
+          "s": 8,
+          "r": 110
+        },
+        "filter_curve": {
+          "cutoff_hz": "420 Hz",
+          "slope": "24 dB/oct",
+          "res": "22%",
+          "hpf_hz": "135 Hz"
+        }
+      },
+      "synth_lab": {
+        "book_principle": "《合成器音乐创作法》PART 1 技法 20–25 揭示了合成器从“平稳铺底”蜕变为“打击乐器”的物理秘密：只要把极短促的包络（15–25ms Decay）接到振荡器音高（技法 20：EG×音高），人耳就不会听出滑音，而是感受到一颗极具穿透力的“木槌敲击瞬态”；配合 OSC A→B 的微量 FM（技法 22）制造非整数倍高频金属光泽，即使只按一个 200ms 短和弦，也能在密不透风的电子鼓组里一剑封喉。",
+        "patch_goal": "在 Serum 2 中结合「Pitch Env 敲击瞬态 + 短 Pluck 24dB 滤波扫频 + 克制 FM 闪烁」捏出穿透力极强的 Quartal House Stab，并叠加 Roland Cloud JUNO-106 经典模拟合唱注入复古灵魂。",
+        "piano_synth_analogies": [
+          {
+            "piano": "钢琴琴槌砸向琴弦的瞬间木头敲击声",
+            "synth": "ENV 3 (18ms) → Coarse Pitch (+12st)",
+            "meaning": "技法 20：极快音高下坠在人耳听来就是结实的“笃”一声物理瞬态，决定 Stab 能否穿出混音"
+          },
+          {
+            "piano": "古钢琴/电钢音叉起音的金属泛音闪烁",
+            "synth": "ENV 2 → OSC B FM from A (16%)",
+            "meaning": "技法 22：FM 旁频仅在起音 120ms 内闪现，随后迅速收暗成温暖锯齿波躯干"
+          },
+          {
+            "piano": "手指离键后制音呢毡迅速止音",
+            "synth": "ENV 1 (A 1ms / D 210ms / S 12% / R 140ms)",
+            "meaning": "利落干净的 Pluck 轮廓，绝不拖泥带水，为下一拍切分留下绝对真空"
+          },
+          {
+            "piano": "演奏厅琴箱木板的空间共鸣扩张",
+            "synth": "Roland JUNO-106 Chorus (Mode I)",
+            "meaning": "模拟 BBD 延迟芯片的立体声扩展，让冷峻四度和弦瞬间长出 90 年代经典唱片厚度"
+          }
+        ],
+        "serum2_params": [
+          {
+            "module": "OSC A",
+            "param": "主躯干锯齿波",
+            "value": "Analog Saw · Uni 3 · Detune 0.09 · Level 80%",
+            "why": "保持 3 声部低失谐确保纯四度和弦音准锐利，保留全套泛音供 24dB 滤波器大幅扫描。"
+          },
+          {
+            "module": "OSC B (FM)",
+            "param": "瞬态玻璃高光层",
+            "value": "Sine/Tri · Oct +1 · Warp: FM (from A) 16%",
+            "why": "对应技法 22：用高八度正弦波做载波接收 OSC A 轻度 FM，为四度和弦擦出晶体敲击边缘。"
+          },
+          {
+            "module": "ENV 3 (Pitch)",
+            "param": "EG × 音高敲击感",
+            "value": "A 0ms · D 18ms · S 0% → Master Tune +12st",
+            "why": "对应技法 20 核心秘技！18ms 内从高八度砸回原音高，瞬间赋予合成器真实敲击骨骼。"
+          },
+          {
+            "module": "FILTER 1 & ENV 2",
+            "param": "24dB 陡坡扫频门",
+            "value": "MG Low 24 · 420Hz · Res 22% · ENV2(D 185ms) +64%",
+            "why": "高起点快关门让四度和弦像在空气中“啪”地炸开一朵泛音礼花，然后 185ms 内优雅收暗。"
+          },
+          {
+            "module": "ENV 1 (Amp)",
+            "param": "利落 Stab 止音轮廓",
+            "value": "A 1ms · D 210ms · S 12% · R 140ms",
+            "why": "对应技法 25 音色设计定理：短衰减配低保持，强迫自己用节奏切分而非长音占满频谱。"
+          },
+          {
+            "module": "TRACK 2 (SUB)",
+            "param": "紧实脉冲 Sub Bass",
+            "value": "Serum 2 Pure Sine + 15% Tube Sat · Mono · D 320ms",
+            "why": "配合短促 Stab 演奏 `G1-A1-C2-D2` 弹性律动，130Hz 以下由它稳稳接住整个舞池重量。"
+          }
+        ],
+        "vst_layering": [
+          {
+            "plugin": "Roland Cloud JUNO-106",
+            "role": "以 -6dB 叠在 Serum 2 底层（仅开锯齿+方波脉冲，打开标志性 `Chorus I` 按钮），注入不可替代的 80/90 年代经典 House 温度。"
+          },
+          {
+            "plugin": "FabFilter Pro-Q 3",
+            "role": "挂在 Stab Bus：在 `135Hz`（18dB/oct）切净低频，并在 `2.2kHz` 动态微推 +1.5dB（或开 Sidechain 让给人声切片）。"
+          },
+          {
+            "plugin": "ValhallaVintageVerb",
+            "role": "设为短而密实的 `Concert Hall / Ambience`（Decay `1.1s`、Pre-Delay `18ms`、Low Cut `420Hz`），**重点：一起打包录进 Resampling 音频里**！"
+          },
+          {
+            "plugin": "ShaperBox 3",
+            "role": "挂在重采样后的 Simpler 轨或总线，做 130 BPM Kick 触发的 `60%` 深度侧链，确保每次底鼓与 Stab 错拍交替呼应。"
+          }
+        ]
+      },
+      "ableton_groove": {
+        "title": "Ableton Live 8 小节 Deep House / UKG Stab 能量弧 × 16-Step 切分网格",
+        "bpm_swing": "130 BPM · Groove Pool: MPC 16 Swing-58",
+        "sidechain_steps": [
+          1,
+          5,
+          9,
+          13
+        ],
+        "energy_arc": [
+          {
+            "bar": "Bar 1–2",
+            "label": "Simpler 低通闷击 Gm11→Am11 四度切分预告",
+            "lvl": 38
+          },
+          {
+            "bar": "Bar 3–4",
+            "label": "推高 Macro 1 / Cutoff + Sub G1–D2 沉底蓄力",
+            "lvl": 68
+          },
+          {
+            "bar": "Bar 5–6",
+            "label": "130 BPM 紧致鼓组轰入 + 错拍 Stab 狂飙",
+            "lvl": 95
+          },
+          {
+            "bar": "Bar 7–8",
+            "label": "Cm11→Dm11 音频反向 Swell + 急停留白",
+            "lvl": 80
+          }
+        ],
+        "tracks": [
+          {
+            "name": "1. Punchy Kick (4/4)",
+            "color": "navy",
+            "steps": [
+              1,
+              5,
+              9,
+              13
+            ],
+            "accents": [
+              1,
+              5,
+              9,
+              13
+            ],
+            "offset": "0ms (G1 基频调音)"
+          },
+          {
+            "name": "2. Crisp Clap / Rim",
+            "color": "coral",
+            "steps": [
+              5,
+              13
+            ],
+            "accents": [
+              5,
+              13
+            ],
+            "offset": "+6ms (松弛咬合)"
+          },
+          {
+            "name": "3. UKG Shuffle Hats",
+            "color": "teal",
+            "steps": [
+              1,
+              3,
+              4,
+              7,
+              8,
+              9,
+              11,
+              12,
+              15,
+              16
+            ],
+            "accents": [
+              3,
+              7,
+              11,
+              15
+            ],
+            "offset": "+15ms (Swing-58)"
+          },
+          {
+            "name": "4. Quartal Stab (Simpler)",
+            "color": "orange",
+            "steps": [
+              1,
+              4,
+              7,
+              11,
+              14
+            ],
+            "accents": [
+              1,
+              7,
+              14
+            ],
+            "offset": "+9ms (音频截断)"
+          },
+          {
+            "name": "5. Mono Sub Pulse",
+            "color": "cobalt",
+            "steps": [
+              1,
+              4,
+              7,
+              10,
+              11,
+              15
+            ],
+            "accents": [
+              1,
+              11
+            ],
+            "offset": "紧咬 Kick 间隙"
+          },
+          {
+            "name": "6. JUNO Air / Rev Swell",
+            "color": "violet",
+            "steps": [
+              1,
+              16
+            ],
+            "accents": [
+              16
+            ],
+            "offset": "Bar 8 倒放推手"
+          }
+        ]
+      },
+      "ableton_lab": {
+        "session_goal": "把你捏好的 Serum 2 + JUNO-106 四度和弦音色渲染成音频（Resampling），拖入 Ableton Live Simpler 的 Slice/Classic 模式，像打击乐手一样在 130 BPM 下演奏出极干脆的 Deep House / UKG 8 小节能量弧。",
+        "steps": [
+          {
+            "title": "先录出 4 枚干湿融合的四度和弦音频母体",
+            "detail": "新建一条 MIDI 轨叠好 `Serum 2 + JUNO-106 + 短混响`，让 4 个和弦（`Gm11 / Am11 / Cm11 / Dm11`）各自相隔 2 拍干净演奏一遍。新建一条 Audio 轨将输入设为 `Resampling`，一键录成 4 枚带真实混响尾音的音频块。"
+          },
+          {
+            "title": "拖入 Simpler Slice 模式（体验“音频即乐器”的截断魔力）",
+            "detail": "按下 `Ctrl+J` 合并这段音频并拖入一条新轨的 `Simpler`，切换至 **`Slice` 模式（Trigger: Gate，Playback: Mono）**，按 Transient 或 Beat 把 4 个和弦切成 4 个打击垫。现在松开琴键的瞬间，连混响尾音都会一起被刀切般利落切断！"
+          },
+          {
+            "title": "130 BPM 经典 House 错拍切分演奏",
+            "detail": "不要在整拍 1、5、9、13 上死板砸和弦！试着用键盘触发这 4 个切片在步进 **`1、4、7、11、14`**（典型 3-3-4-4-2 拉丁/UKG 切分骨架）上交错对话，并载入 `MPC 16 Swing-58.agr`。"
+          },
+          {
+            "title": "Sub Bass 错拍填空与底鼓调音",
+            "detail": "对应《电子音乐创作法》CH1：把 Kick 调音（Pitch/EQ 基频）对准 G1（49Hz），让 Mono Sub Bass 在步进 `4、7、10、15` 穿插于 Kick 之间，用波峰交替避免低频叠撞。"
+          },
+          {
+            "title": "Simpler 内置滤波扫频 + Reverse 倒放推手",
+            "detail": "把 Simpler 自身的 `Filter Cutoff`（24dB MS2/OSR 模拟模式）从 350Hz 随 Bar 1→6 自动化推开至 4kHz；在 Bar 8 结尾截取一枚 `Dm11` 切片反转（`R` 键）做成倒吸气 Swell，完美衔接回第 1 小节！"
+          }
+        ],
+        "mix_tip": "联动《电子音乐创作法》CH1 声音存在感原则：用 Simpler Resampling 处理 House Stab 有一个隐藏混音红利——因为你把混响和合唱一起采样进音频并用 Gate 硬性截断，混响再也不会无休止堆积成一团低中频浓雾！每次松手后留下的 100ms 绝对静默，会让紧接着出现的 Kick 和下一击 Stab 显得无比巨大、昂贵。"
+      },
+      "ab_experiments": [
+        {
+          "name": "实验 A｜无脑长按三度和弦 vs Pitch EG 四度 Stab",
+          "state_a": "关掉 Pitch Env + 弹传统三度长按 Sustain + 关 135Hz 高通",
+          "state_b": "Quartal 4-4-4-3 + Pitch Env +12st(18ms) + 135Hz 高通",
+          "listen_for": "对比 A/B 在鼓组中的存在感：A 状态立刻被底鼓与军鼓吞没发糊；B 状态每一下敲击都像木槌般精准穿透空气，且高级感倍增。"
+        },
+        {
+          "name": "实验 B｜MIDI 拖尾直出 vs Resampling Simpler 音频截断",
+          "state_a": "直接用 MIDI 跑合成器加长混响（尾音无限重叠）",
+          "state_b": "Resampling 进 Simpler Gate 截断 + MPC Swing-58 切分",
+          "listen_for": "听 B 状态音符之间刀切般的“呼吸真空”——正是这种物理级的干净留白，让 130 BPM 律动瞬间长出弹性与高级俱乐部质感。"
+        }
+      ],
+      "skill_axes": [
+        {
+          "name": "爵士和弦 Voicing",
+          "prev_score": 66,
+          "curr_score": 73
+        },
+        {
+          "name": "声部导进与重配",
+          "prev_score": 61,
+          "curr_score": 67
+        },
+        {
+          "name": "Serum 2 合成设计",
+          "prev_score": 52,
+          "curr_score": 61
+        },
+        {
+          "name": "Ableton 律动编曲",
+          "prev_score": 51,
+          "curr_score": 59
+        },
+        {
+          "name": "情绪采样与人声",
+          "prev_score": 34,
+          "curr_score": 40
+        },
+        {
+          "name": "低频与空间混音",
+          "prev_score": 45,
+          "curr_score": 52
+        }
+      ],
+      "practice_blocks": [
+        {
+          "duration": "15 分钟",
+          "stage": "阶段 1｜四度卡尺平行移调练",
+          "task": "脱离 DAW，左手固定 `1-4-b7` 纯四度指型、右手叠 `b3-5`，在 G/C/F/Bb 四调连贯平移演奏 i11–ii11–iv11–v11。"
+        },
+        {
+          "duration": "20 分钟",
+          "stage": "阶段 2｜技法 20–25 盲拧塑形",
+          "task": "从 Serum 2 Init 亲手接入 Pitch Env (+12st/18ms) 与 OSC A→B 16% FM，对比 FM 15% 与 55% 的听觉分水岭，叠入 JUNO-106 合唱。"
+        },
+        {
+          "duration": "25 分钟",
+          "stage": "阶段 3｜Resampling + Simpler 切片工程",
+          "task": "将四度和弦重采样为音频放进 Simpler Slice Gate 模式，写出 130 BPM 切分律动，完成实验 A/B 听觉对照与 Bar 8 倒放 Swell。"
+        },
+        {
+          "duration": "15 分钟",
+          "stage": "阶段 4｜原创 Stab 动机迁移",
+          "task": "保持今天这套 Resampled Simpler 音色，自己在 C Minor 或 E Minor 里新录一组四度平行移调 Stab 动机并导出 WAV。"
+        }
+      ],
+      "practice": {
+        "checklist": [
+          "能脱离乐谱在 130 BPM 下用 4-4-4-3 / 纯四度指型流畅平移弹奏 `Gm11 → Am11 → Cm11 → Dm11` 并移调至 C/F 小调",
+          "已亲耳完成「实验 A（三度长音糊混 vs 四度+Pitch Env 穿透）」，掌握 18ms 音高敲击瞬态听感",
+          "已从 Serum 2 Init 亲手配置 `ENV 3→Pitch` 与 `OSC A→B FM (16%)` 并叠层 `JUNO-106`，保存预设 `04_Quartal_FM_Stab`",
+          "已完成将合成器+混响 `Resampling` 录成音频，并载入 `Ableton Simpler (Slice + Gate)` 完成「实验 B」切分对比",
+          "已在 130 BPM 工程中做好 Kick(G1) 与 Mono Sub 错拍互补，加入 Bar 8 倒放音频 Swell 衔接",
+          "已导出今日 8 小节 Deep House/UKG Stab Demo 与 1 条自创调性变体 WAV 音频归档"
+        ],
+        "quiz": "在制作 Deep House / UKG Stab 时，为什么先在合成器上加好短混响、一起重采样（Resampling）成音频后丢进 Simpler Gate 模式演奏，比直接用合成器挂实时混响听起来更“干脆、有弹性”？",
+        "quiz_hint": "直接挂在合成器后的混响是独立持续的，就算你松开琴键，上一拍的混响尾音仍会流淌并盖住下一拍的空隙；而把“干声+混响”一起重采样进 Simpler 的 `Gate/Mono` 模式后，每次松键或触发下一个切片，旧切片的混响尾音会被硬件级瞬间切断（Truncate），创造出人类乐器物理上做不到的“瞬态呼吸真空”，这也是经典采样器（Akai MPC / E-mu）统治舞曲黄金时代的核心美学！",
+        "next_preview": "【Day 05｜Neo-Soul / Robert Glasper 平行滑移 × Fred again.. 人声情绪切片核心课】明天我们将进入第一模块的终极高潮！融合今天学到的平行滑移思维与 Rhodes Anthology 温暖电钢，解锁 Constant Structure 固定结构滑移（maj9/m11）＋ Celemony Melodyne / Simpler Transient 人声碎片切片，彻底拆解 Fred again.. 最具感染力的 134 BPM 情绪神曲配方！"
+      },
+      "_source_file": "2026-12-02-lesson.json"
+    },
     {
       "meta": {
         "local_date": "2026-12-01",
@@ -1727,7 +2304,7 @@ window.STUDIO_DATA = {
   ],
   "curriculum": {
     "version": "1.0",
-    "current_lesson_index": 3,
+    "current_lesson_index": 4,
     "completed_lessons": [
       {
         "id": "D01",
@@ -1743,6 +2320,11 @@ window.STUDIO_DATA = {
         "id": "D03",
         "date": "2026-12-01",
         "title": "Shell Voicing + 顶部张力音（9/11/13）与 LFO 微漂移模拟磁带温度"
+      },
+      {
+        "id": "D04",
+        "date": "2026-12-02",
+        "title": "Quartal Voicing（四度叠置和弦）× EG 音高打击感与 House 经典 Stab"
       }
     ],
     "modules": [
@@ -2056,50 +2638,50 @@ window.STUDIO_DATA = {
   },
   "tracker": {
     "version": "1.0",
-    "last_updated": "2026-12-01",
-    "total_days_completed": 3,
+    "last_updated": "2026-12-02",
+    "total_days_completed": 4,
     "skill_axes": [
       {
         "id": "jazz_voicing",
         "name": "爵士和弦 Voicing",
-        "prev_score": 59,
-        "curr_score": 66,
-        "note": "掌握 D Minor / F Major 极简 3 音 Shell 外壳（1-3-7）+ 右手 2 音 9/11/13 顶部高光（Gm11-C13-Fmaj13-Dm11）"
+        "prev_score": 66,
+        "curr_score": 73,
+        "note": "掌握 McCoy Tyner / Bill Evans《So What》4-4-4-3 四度叠置与纯四度平行抓手（Gm11-Am11-Cm11-Dm11）"
       },
       {
         "id": "voice_leading",
         "name": "声部导进与重配",
-        "prev_score": 54,
-        "curr_score": 61,
-        "note": "完成五音彻底减法与 Bb3/F3 锚点导进，理解壳—肉分离法跨调推演"
+        "prev_score": 61,
+        "curr_score": 67,
+        "note": "打通 G Dorian 四度平行平移（Quartal Planing）与 E5→Eb5 模态色彩折返"
       },
       {
         "id": "synth_design",
         "name": "Serum 2 / 合成设计",
-        "prev_score": 43,
-        "curr_score": 52,
-        "note": "吃透《合成器音乐创作法》技法 14-19，打通 LFO→Fine Pitch (±9ct)/Cutoff/Amp 与 Chaos 有机漂移"
+        "prev_score": 52,
+        "curr_score": 61,
+        "note": "掌握《合成器音乐创作法》技法 20–25：18ms Pitch Env 敲击瞬态 + OSC A→B 16% FM + Roland JUNO-106 Chorus 叠层"
       },
       {
         "id": "ableton_groove",
         "name": "Ableton 律动与编曲",
-        "prev_score": 44,
-        "curr_score": 51,
-        "note": "构建 124 BPM Lo-Fi House 切分律动，用 Max for Live LFO 联动 TAIP/Super VHS 呼吸"
+        "prev_score": 51,
+        "curr_score": 59,
+        "note": "完成 130 BPM Deep House/UKG 切分律动，掌握 Resampling 进 Simpler Slice Gate 演奏"
       },
       {
         "id": "vocal_sampling",
         "name": "情绪采样与人声切片",
-        "prev_score": 30,
-        "curr_score": 34,
-        "note": "通过磁带 Wash 气口与 11-13kHz 滚降营造胶片人声空气留白"
+        "prev_score": 34,
+        "curr_score": 40,
+        "note": "学会把含混响和弦重采样进 Simpler 做硬件式 Gate 截断与 Bar 8 倒放 Swell"
       },
       {
         "id": "mix_space",
         "name": "低频与空间混音",
-        "prev_score": 38,
-        "curr_score": 45,
-        "note": "掌握极简 5 音降低 TAIP 磁带互调失真（IMD）纪律与 125Hz 高通 + 12kHz 温柔模拟滚降"
+        "prev_score": 45,
+        "curr_score": 52,
+        "note": "利用 Simpler 音频截断消除混响尾音堆积 + 135Hz HPF 与 Kick(G1)/Sub 错拍互补"
       }
     ],
     "mastered_voicings": [
@@ -2113,13 +2695,18 @@ window.STUDIO_DATA = {
       "Gm11 (Shell: G3-Bb3-F4 | RH: A4-C5)",
       "C13 (Shell: C3-E3-Bb3 | RH: D4-A4)",
       "Fmaj13 (Shell: F3-A3-E4 | RH: G4-D5)",
-      "Dm11 (Shell: D3-F3-C4 | RH: E4-G4)"
+      "Dm11 (Shell: D3-F3-C4 | RH: E4-G4)",
+      "Gm11 (So What Quartal: G3-C4-F4 | RH: Bb4-D5)",
+      "Am11 (Dorian Quartal: A3-D4-G4 | RH: C5-E5)",
+      "Cm11 (Pure Quartal: G3-C4-F4 | RH: Bb4-Eb5)",
+      "Dm11 (Pure Quartal: A3-D4-G4 | RH: C5-F5)"
     ],
     "built_synth_patches": [
       "01_Fred_Warm_JazzPad (Serum 2)",
       "01_Pure_Mono_Glide_Sub (Serum 2)",
       "02_Fred_Breathing_Drop2 (Serum 2)",
-      "03_Fred_Tape_Shell_Pad (Serum 2)"
+      "03_Fred_Tape_Shell_Pad (Serum 2)",
+      "04_Quartal_FM_Stab (Serum 2 + JUNO-106)"
     ],
     "history": [
       {
@@ -2139,6 +2726,11 @@ window.STUDIO_DATA = {
         "day_code": "D03",
         "title": "Shell Voicing + 顶部张力音（9/11/13）与 LFO 微漂移模拟磁带温度",
         "pdf_drive_id": "1iCFglD8yChzyGT8cmJFC-p3LJanSIOdv"
+      },
+      {
+        "date": "2026-12-02",
+        "day_code": "D04",
+        "title": "Quartal Voicing（四度叠置和弦）× EG 音高打击感与 House 经典 Stab"
       }
     ]
   },
