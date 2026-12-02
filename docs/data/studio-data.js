@@ -1,5 +1,5 @@
 window.STUDIO_DATA = {
-  "built_at_utc": "2026-12-02T03:04:01Z",
+  "built_at_utc": "2026-12-02T06:02:47Z",
   "lesson_count": 4,
   "lessons": [
     {
