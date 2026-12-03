@@ -1,7 +1,588 @@
 window.STUDIO_DATA = {
-  "built_at_utc": "2026-12-02T06:02:47Z",
-  "lesson_count": 4,
+  "built_at_utc": "2026-12-03T03:03:34Z",
+  "lesson_count": 5,
   "lessons": [
+    {
+      "meta": {
+        "local_date": "2026-12-03",
+        "day_code": "D05",
+        "next_day_code": "D06",
+        "day_num": 5,
+        "module_name": "模块一：钢琴思维重构 × 爵士基础 Voicing × 合成器底层物理",
+        "headline": "【Day 05】Fred again.. 核心配方：Robert Glasper 平行和弦滑移 × 人声情绪切片与频谱平衡",
+        "key_bpm": "Eb Major / C Minor · 134 BPM",
+        "duration": "75 分钟",
+        "book_ref": "《电子音乐创作法》CH1 01–07（等响度曲线、音压、频率平衡、声音存在感与前级模拟染色）",
+        "gear_used": "Ableton Live (Simpler Slice + Groove Pool) · Rhodes Anthology · Serum 2 (Multisample/Sample) · Celemony Melodyne · ValhallaSupermassive · FabFilter Pro-Q 3 · BABY Audio TAIP"
+      },
+      "learning_bridge": {
+        "prev": "D04：打破三度惯性！掌握 McCoy Tyner / Bill Evans 四度叠置（Quartal）与 Pitch Env 瞬态 House Stab。",
+        "today": "模块一收官核心课！用 Robert Glasper 式 Constant Structure（固定结构平行滑移）写出无解决感迷幻循环（Ebmaj9 → Dbmaj9 → Cm11 → Bbm11），融合 Rhodes Anthology + Serum 2 Multisample 叠层，结合 Melodyne 音高对齐与 Ableton Simpler Slice 复刻 Fred again.. 人声碎片情绪切片。",
+        "next": "D06：进入模块二低频统治力！解锁三全音替代（Tritone Sub bII7→I）下行低音线与低徊正弦波 Sub Bass（Bb Minor · 130 BPM）。"
+      },
+      "fred_vibe": {
+        "core_thesis": "Fred again.. 令人热泪盈眶的秘密，从不是复杂的炫技和声，而是用 Robert Glasper 式的平行悬浮和弦托住一段带呼吸瑕疵的真实人声碎片，在等响度曲线最敏感的 2–4kHz 区间讲完一个深夜故事。",
+        "master_monologue": "欢迎来到第一模块的终极收官课！前四天你已经重塑了双手几何（Rootless、Drop 2、Shell、Quartal），今天我们把所有拼图接入一条最贴近 Fred again.. 灵魂的 134 BPM 情绪动脉：同一段 4 小节 Eb Major / C Minor 循环——`Ebmaj9 → Dbmaj9 → Cm11 → Bbm11`。注意看它的魔法：Bar 1→2 是大九和弦原封不动向下滑移一个全音（Constant Structure），Bar 3→4 是小十一和弦原封不动向下滑移一个全音！没有传统古典乐强迫解决的 V→I 俗套，只有像凌晨地铁车窗外霓虹倒退般的迷幻漂浮感。接着，我们直接联动《电子音乐创作法》CH1 01–07 的核心声学铁律——等响度曲线（Fletcher-Munson）与声音存在感（Presence）：用 Rhodes Anthology 的温润电钢骨架叠上 Serum 2 的 Multisample/Sample 空气纹理，严守 1–4kHz 人耳黄金窗让位给人声；再通过 Celemony Melodyne 调准人声碎片情绪音高，丢进 Ableton Live Simpler Slice 模式配合 16 分音符微延迟 Swing，造出让心脏共振的 8 小节能量弧。"
+      },
+      "system_map": {
+        "causal_chain": [
+          {
+            "step": "STEP 01 · 和声滑移",
+            "title": "Constant Structure",
+            "desc": "maj9 与 m11 固定手型平行下行，制造无解决悬停",
+            "color": "cobalt"
+          },
+          {
+            "step": "STEP 02 · 频谱留窗",
+            "title": "等响度曲线 × 让位",
+            "desc": "CH1 01–07：2–4kHz 留给人声碎片，电钢护住暖中频",
+            "color": "teal"
+          },
+          {
+            "step": "STEP 03 · 混合叠层",
+            "title": "Rhodes × Serum 2 采样",
+            "desc": "真电钢瞬态 + Multisample 纹理 + 磁带模拟染色",
+            "color": "orange"
+          },
+          {
+            "step": "STEP 04 · 切片律动",
+            "title": "Melodyne + Simpler",
+            "desc": "Transient/Manual 切片 + 16 分微延迟 Swing 爆发",
+            "color": "violet"
+          }
+        ],
+        "spectrum_bands": [
+          {
+            "range": "38–105 Hz",
+            "owner": "Kick + Glide Mono Sub",
+            "role": "Eb2–Db2–C2–Bb1 下行地基（电钢低频全切）",
+            "color": "cobalt",
+            "pct": 22
+          },
+          {
+            "range": "150–800 Hz",
+            "owner": "Rhodes Anthology (LH)",
+            "role": "3-5-7-9 温暖木质共鸣，撑起 Neo-Soul 躯干",
+            "color": "teal",
+            "pct": 26
+          },
+          {
+            "range": "800Hz–4kHz",
+            "owner": "Fred Vocal Slice + Melodyne",
+            "role": "等响度最敏感存在感区！电钢于 2.4kHz 主动让位",
+            "color": "orange",
+            "pct": 28
+          },
+          {
+            "range": "4kHz–15kHz",
+            "owner": "Serum 2 Sample Air + Supermassive",
+            "role": "Multisample 颗粒光晕与超长星云混响尾音",
+            "color": "violet",
+            "pct": 24
+          }
+        ]
+      },
+      "multi_angle_lenses": [
+        {
+          "angle": "🎹 钢琴体感视角",
+          "subtitle": "CONSTANT STRUCTURE HAND SHIFT",
+          "insight": "把双手当成两块凝固的“爵士印章”！`Ebmaj9`（`G3-Bb3-D4-F4`）与 `Dbmaj9`（`F3-Ab3-C4-Eb4`）**手指相对间距完全不变**，整体往左平移两个半音；`Cm11` 与 `Bbm11` 亦然。你的大脑无需重新计算和弦内音，只需享受手指在黑键与白键间平行滑翔的丝滑阻力。"
+        },
+        {
+          "angle": "🎼 爵士和声视角",
+          "subtitle": "MODAL PLANING & SUSPENSION",
+          "insight": "这正是 Robert Glasper 与 D'Angelo 统治 Neo-Soul 的核心密码——**Constant Structure（固定结构平行移动）**。`Dbmaj9` 是从 Eb Mixolydian 借来的 `bVIImaj9`，`Bbm11` 是柔和的 `v11`。用两个相邻的平行滑移取代 `Bb13 → Ebmaj9` 的属解决，情绪永远停留在“既渴望又克制”的电影长镜头里。"
+        },
+        {
+          "angle": "🔬 声学物理视角",
+          "subtitle": "EQUAL LOUDNESS & PRESENCE",
+          "insight": "对应《电子音乐创作法》CH1 01–07：人耳在 **2–4kHz 区间遵循等响度曲线（Fletcher-Munson）极为敏感**。若 Rhodes 电钢与人声切片同时在 `2.4kHz` 堆积，音量不大也会刺耳疲劳！在电钢总线用 Pro-Q 3 动态削减 `2.4kHz (-2.5dB)`，人声碎片立刻无需推高推子就“浮到脸前”（Presence）。"
+        },
+        {
+          "angle": "🎚️ 情绪制作视角",
+          "subtitle": "FRED AGAIN.. VOCAL SLICING",
+          "insight": "Fred 从不把人声切片当成完美歌唱，而是当成“会说话的打击乐与和声延伸”：先用 **Melodyne** 把语音碎片轻拉进 Eb 大调五声音阶（留住气声与哭腔颤音），再丢进 **Ableton Simpler Slice** 用 `16 分微延迟 Swing` 与 **ValhallaSupermassive** 制造潮汐般吞吐。"
+        }
+      ],
+      "harmony": {
+        "topic": "在 Eb Major / C Minor（134 BPM）中演练 Robert Glasper 标志性的 Constant Structure 平行和弦滑移（Ebmaj9 → Dbmaj9 → Cm11 → Bbm11），用 maj9/m11 悬浮循环构筑 Fred again.. 情绪底座",
+        "progression_summary": "Ebmaj9 (Imaj9) → Dbmaj9 (bVIImaj9) → Cm11 (vi11) → Bbm11 (v11)",
+        "piano_to_electronic_shift": "传统古典和声训练教你“每换一个和弦就必须找共同音、严格遵循功能解决（T→S→D→T）”。但 Neo-Soul 与当代情绪电子恰恰相反：**当所有声部保持完全相同的和弦形状平行移动（Planing），调性重力会暂时消失**。这种脱离古典功能引力的悬浮感，能腾出巨大的情感留白，让上面的人声采样成为唯一引领听众情绪的叙事主角。",
+        "reharm_tip": "请用「双结构印章滑移法」练透 12 调：① 固定第一枚印章 `maj9`（左手 `3-5-7-9` + 右手 `5-7-9`），任选起始调向下平行滑 2 半音（如 `Ebmaj9→Dbmaj9`、`Abmaj9→Gbmaj9`、`Cmaj9→Bbmaj9`）；② 固定第二枚印章 `m11`（左手 `b3-5-b7-9` + 右手 `11-b7-9`），同样连续做大二度平行下行（`Cm11→Bbm11`、`Fm11→Ebm11`）；③ 闭眼把四小节循环弹进 134 BPM 节拍器，右手刻意加入 `16 分音符滚奏（Grace Note Roll）` 模拟电钢灵魂触键。"
+      },
+      "chord_voicings": [
+        {
+          "chord": "Ebmaj9 (Constant I)",
+          "function": "Imaj9",
+          "sub_root": "Eb2",
+          "vl_badge": "① 暖阳大九起手",
+          "lh": [
+            "G3",
+            "Bb3",
+            "D4",
+            "F4"
+          ],
+          "rh": [
+            "Bb4",
+            "D5",
+            "F5"
+          ],
+          "intervals": "LH: 3-5-7-9 | RH: 5-7-9",
+          "voice_leading": "纯粹无根音 `maj9` 印章！三音 `G3` 托底，九音 `F4/F5` 在高音区闪耀，为紧接而来的平行降全音埋下温暖对照。"
+        },
+        {
+          "chord": "Dbmaj9 (Parallel bVII)",
+          "function": "bVIImaj9",
+          "sub_root": "Db2",
+          "vl_badge": "② Constant Structure -2st",
+          "lh": [
+            "F3",
+            "Ab3",
+            "C4",
+            "Eb4"
+          ],
+          "rh": [
+            "Ab4",
+            "C5",
+            "Eb5"
+          ],
+          "intervals": "LH: 3-5-7-9 | RH: 5-7-9",
+          "voice_leading": "七根手指形状零改变，整体严格向下平移 2 个半音！`Db2` 根音与 `Eb` 主调形成迷幻 Mixolydian 色彩，瞬间拔高电影感。"
+        },
+        {
+          "chord": "Cm11 (Glasper vi11)",
+          "function": "vi11",
+          "sub_root": "C2",
+          "vl_badge": "③ 丝滑步进转入小十一",
+          "lh": [
+            "Eb3",
+            "G3",
+            "Bb3",
+            "D4"
+          ],
+          "rh": [
+            "F4",
+            "Bb4",
+            "D5"
+          ],
+          "intervals": "LH: b3-5-b7-9 | RH: 11-b7-9",
+          "voice_leading": "左手全部声部仅顺滑下行半音/全音（`F3→Eb3, Ab3→G3, C4→Bb3, Eb4→D4`），右手亮出 Neo-Soul 最核心的 11 音 `F4` 雾气！"
+        },
+        {
+          "chord": "Bbm11 (Parallel v11)",
+          "function": "v11",
+          "sub_root": "Bb1",
+          "vl_badge": "④ 再次 -2st 悬浮回环",
+          "lh": [
+            "Db3",
+            "F3",
+            "Ab3",
+            "C4"
+          ],
+          "rh": [
+            "Eb4",
+            "Ab4",
+            "C5"
+          ],
+          "intervals": "LH: b3-5-b7-9 | RH: 11-b7-9",
+          "voice_leading": "再次以固定 `m11` 印章平行下行 2 半音！`Bbm11` 替代刺耳属七回到 `Ebmaj9`，构成绵延无尽的 Fred again.. 深夜循环。"
+        }
+      ],
+      "pitfalls": [
+        {
+          "mistake": "20 年钢琴手炫技瘾：把每个和弦都加满密集十六分音符装饰音，还把电钢中高频开得像独奏音乐会一样亮",
+          "fix": "在 Fred again.. 风格里，**人声切片才是真正的主唱**！请把电钢视为“温柔托住人声的绒布毯”，用 Pro-Q 3 在 `2.4kHz` 轻挖一个让位凹槽，并用《电子音乐创作法》CH1 等响度思维检查：小音量下也能一眼听清人声呼吸，才算及格。"
+        },
+        {
+          "mistake": "用 Melodyne 把人声切片修成 100% 死板的机器人电音，且切片步进完全对齐呆板 1/16 网格",
+          "fix": "在 Melodyne 里 **Pitch Drift（音高漂移）保留 40–60%** 留住人类真声叹息，只修正跑调中心（Pitch Center）；在 Ableton 里务必打开 `MPC 16 Swing` 或手动将部分人声切片右移 `+14ms` 微延迟，制造醉意拉扯感。"
+        }
+      ],
+      "synth_diagram": {
+        "patch_name": "Glasper Rhodes × Serum 2 Multisample/Sample 情绪叠层",
+        "signal_nodes": [
+          {
+            "name": "RHODES",
+            "detail": "Rhodes Anthology",
+            "sub": "Warm Tine + Tremolo"
+          },
+          {
+            "name": "SERUM 2",
+            "detail": "Sample / Multisample",
+            "sub": "Tape Choir + Vinyl Air"
+          },
+          {
+            "name": "FILTER 1",
+            "detail": "MG Low 12 · 1.8kHz",
+            "sub": "Keytrack 30% · Warmth"
+          },
+          {
+            "name": "COLOR + SPACE",
+            "detail": "TAIP + Pro-Q3 + Verb",
+            "sub": "2.4kHz Dip · Supermassive"
+          }
+        ],
+        "mod_routes": [
+          {
+            "src": "Velocity",
+            "dst": "Rhodes Bark + Serum Level",
+            "amt": "轻弹仅听见云雾采样，重弹激发 Rhodes 钟片颗粒"
+          },
+          {
+            "src": "LFO 1 (0.35Hz)",
+            "dst": "Sample Fine Pitch",
+            "amt": "±9 cents（老式磁带轻微走音温情）"
+          },
+          {
+            "src": "ENV 2 (380ms)",
+            "dst": "Filter 1 Cutoff",
+            "amt": "+22%（轻柔吐气，绝不抢人声 3kHz 领地）"
+          },
+          {
+            "src": "Macro 1",
+            "dst": "Supermassive Mix + High Cut",
+            "amt": "控制和弦退入远景云端，让位给 Bar 5 人声爆发"
+          }
+        ],
+        "amp_env": {
+          "a": 12,
+          "d": 640,
+          "s": 68,
+          "r": 580
+        },
+        "flt_env": {
+          "a": 35,
+          "d": 520,
+          "s": 40,
+          "r": 450
+        },
+        "filter_curve": {
+          "cutoff_hz": "1800 Hz",
+          "slope": "12 dB/oct",
+          "res": "10%",
+          "hpf_hz": "150 Hz"
+        }
+      },
+      "synth_lab": {
+        "book_principle": "《电子音乐创作法》CH1 01–07 指出：人耳并非一把平直的尺，而是遵循**等响度曲线（Equal-Loudness Contour）**——在中小监听音量下，超低频（<60Hz）与超高频（>10kHz）会大幅衰减，而 **1–4kHz 则是决定“声音存在感（Presence）”与听觉聚焦的核心战场**。因此，真正高级的频谱平衡不是把每一轨都拧亮，而是通过模拟前级染色（Harmonic Saturation）丰润中低频密度，同时为绝对主角（人声切片）清理出干净的 2–4kHz 专属舞台。",
+        "patch_goal": "以 Rhodes Anthology 真实电钢为核心躯干，利用 **Serum 2 全新 Multisample / Sample 引擎**叠加一层微弱的磁带人声/弦乐空气粒子，再挂上 BABY Audio TAIP 模拟染色与 FabFilter Pro-Q 3 精准频率让位。",
+        "piano_synth_analogies": [
+          {
+            "piano": "Rhodes 真琴音叉与橡胶槌的温润触感",
+            "synth": "Rhodes Anthology (Tine + Preamp)",
+            "meaning": "提供无可替代的有机瞬态与奇次谐波木质感，完美响应你 20 年钢琴指尖力度"
+          },
+          {
+            "piano": "录音棚老式磁带机捕获的环境空气沙沙声",
+            "synth": "Serum 2 Sample / Multisample 引擎",
+            "meaning": "Serum 2 支持直接载入多采样/环境氛围采样作为第二振荡器，为冷冰电声垫上一层胶片呼吸"
+          },
+          {
+            "piano": "演奏者刻意踩下左踏板（Una Corda）退居伴奏位",
+            "synth": "Pro-Q 3 在 2.4kHz 凹陷 -2.5dB",
+            "meaning": "CH1 频率平衡实战：物理上把电钢推后半步，让 Fred 式人声碎片瞬间站上舞台中央"
+          },
+          {
+            "piano": "模拟调音台前级（Preamp）推大后的温暖饱和",
+            "synth": "BABY Audio TAIP (Drive 22% + Glue)",
+            "meaning": "CH1 07 模拟染色：用轻度磁带偶次谐波粘合 Rhodes 与 Serum 2，提升主观响度而不炸峰值"
+          }
+        ],
+        "serum2_params": [
+          {
+            "module": "OSC A (Serum 2)",
+            "param": "Multisample / Sample 纹理层",
+            "value": "Sample / Multisample Engine · Warm Felt / Choir Pad · -9dB",
+            "why": "发挥 Serum 2 新引擎威力：叠在 Rhodes 背后补足长延音空气云雾，消除电钢自然衰减后的空洞感。"
+          },
+          {
+            "module": "OSC B (Serum 2)",
+            "param": "柔和次级正弦暖流",
+            "value": "Basic Sine · Oct 0 · Level 25% · Fine +4ct",
+            "why": "在 `200–450Hz` 增加极细腻的基频厚度，让平行滑移和弦在大音量下依然稳重不单薄。"
+          },
+          {
+            "module": "FILTER 1",
+            "param": "12dB 丝绒低通",
+            "value": "MG Low 12 · Cutoff 1.8kHz · Res 10% · Keytrack 30%",
+            "why": "缓坡 12dB 温和收暗纹理层高频，防止与人声碎片 `3–8kHz` 齿音/气声打架。"
+          },
+          {
+            "module": "ENV 1 & LFO 1",
+            "param": "呼吸包络 + 磁带微颤",
+            "value": "A 12ms · D 640ms · S 68% · R 580ms | LFO1→Fine ±9ct",
+            "why": "让 Serum 2 纹理比 Rhodes 慢 12ms 出现，形成“电钢先点亮、云雾后包裹”的纵深听感。"
+          },
+          {
+            "module": "TRACK 1 (KEYS)",
+            "param": "Rhodes Anthology 主力层",
+            "value": "Suitcase 73 Warm · Stereo Tremolo 1/8 · Drive 18%",
+            "why": "负责 `Ebmaj9→Dbmaj9→Cm11→Bbm11` 全部真人力度演奏，150Hz 以下由 Pro-Q 3 切净。"
+          },
+          {
+            "module": "TRACK 3 (SUB)",
+            "param": "Glide 滑移正弦 Sub",
+            "value": "Serum 2 Pure Sine + 12% Tape Sat · Mono · Porta 55ms",
+            "why": "紧跟 `Eb2→Db2→C2→Bb1` 平行下行低音线，55ms 滑音让每一次全音下坠充满重力与情绪牵引。"
+          }
+        ],
+        "vst_layering": [
+          {
+            "plugin": "Celemony Melodyne",
+            "role": "挂载于原声人声素材轨（或先渲染修正）：将零散说话/清唱拖入 `Eb 大调 / C 小调`，保留 `50%` 自然音高抖动，调出最催泪的旋律动机再送进 Simpler。"
+          },
+          {
+            "plugin": "Rhodes Anthology",
+            "role": "担任主和声乐器，通过轻柔滚奏（Micro-Roll）展现 Robert Glasper 式 Neo-Soul 灵魂律动。"
+          },
+          {
+            "plugin": "ValhallaSupermassive",
+            "role": "挂在人声切片与和弦 Send 轨（选 `Gemini` 或 `Great Annihilator` 预设，Mix 100%、Low Cut 380Hz、Feedback 62%），瞬间织出星云般无限延展的情绪海。"
+          },
+          {
+            "plugin": "BABY Audio TAIP + FabFilter Pro-Q 3",
+            "role": "Keys 总线先用 TAIP 注入 `22%` 模拟磁带温度，再用 Pro-Q 3 在 `150Hz` 高通、`2.4kHz` 动态闪避人声轨（Sidechain Dynamic EQ -2.5dB）。"
+          }
+        ]
+      },
+      "ableton_groove": {
+        "title": "Ableton Live 8 小节 Fred again.. 情绪能量弧 × Simpler 切片与 16 分微延迟 Swing",
+        "bpm_swing": "134 BPM · Groove Pool: MPC 16 Swing-60 + Track Delay 微偏移",
+        "sidechain_steps": [
+          1,
+          7,
+          11
+        ],
+        "energy_arc": [
+          {
+            "bar": "Bar 1–2",
+            "label": "仅留独奏 Rhodes 滚奏 + 零星人声呼吸碎片（私密叙事）",
+            "lvl": 34
+          },
+          {
+            "bar": "Bar 3–4",
+            "label": "Serum 2 Multisample 空气涌入 + Eb2→Bb1 Sub 滑音托起",
+            "lvl": 65
+          },
+          {
+            "bar": "Bar 5–6",
+            "label": "134 BPM UKG 鼓组轰入 + Simpler 人声主动机密集切分",
+            "lvl": 96
+          },
+          {
+            "bar": "Bar 7–8",
+            "label": "Bbm11 悬停 + ValhallaSupermassive Wash-Out 推高回落",
+            "lvl": 84
+          }
+        ],
+        "tracks": [
+          {
+            "name": "1. UKG Warm Kick",
+            "color": "navy",
+            "steps": [
+              1,
+              7,
+              11
+            ],
+            "accents": [
+              1,
+              11
+            ],
+            "offset": "0ms (Eb1/C2 紧实低频)"
+          },
+          {
+            "name": "2. Brushed Snare / Rim",
+            "color": "coral",
+            "steps": [
+              5,
+              13
+            ],
+            "accents": [
+              5,
+              13
+            ],
+            "offset": "+10ms (Neo-Soul 后坐)"
+          },
+          {
+            "name": "3. Dusty 16th Hats",
+            "color": "teal",
+            "steps": [
+              1,
+              3,
+              4,
+              6,
+              8,
+              9,
+              11,
+              12,
+              14,
+              16
+            ],
+            "accents": [
+              3,
+              8,
+              11,
+              16
+            ],
+            "offset": "+18ms (Swing-60)"
+          },
+          {
+            "name": "4. Rhodes + Serum 2 Keys",
+            "color": "orange",
+            "steps": [
+              1,
+              5,
+              10
+            ],
+            "accents": [
+              1,
+              10
+            ],
+            "offset": "+12ms (自然滚奏微滞)"
+          },
+          {
+            "name": "5. Glide Mono Sub",
+            "color": "cobalt",
+            "steps": [
+              1,
+              7,
+              11
+            ],
+            "accents": [
+              1
+            ],
+            "offset": "55ms 滑音下行"
+          },
+          {
+            "name": "6. Simpler Vocal Slices",
+            "color": "violet",
+            "steps": [
+              1,
+              3,
+              6,
+              8,
+              10,
+              14,
+              15
+            ],
+            "accents": [
+              1,
+              6,
+              14
+            ],
+            "offset": "+14ms (微延迟情绪拉扯)"
+          }
+        ]
+      },
+      "ableton_lab": {
+        "session_goal": "围绕 `Ebmaj9 → Dbmaj9 → Cm11 → Bbm11` 平行滑移和声，用 Celemony Melodyne + Ableton Simpler Slice 模式亲手切出一条直击灵魂的 Fred again.. 人声碎片旋律，并在 134 BPM 16 分微延迟 Swing 下完成 8 小节成品。",
+        "steps": [
+          {
+            "title": "亲手弹录带滚奏灵魂的 Rhodes + Serum 2 叠层",
+            "detail": "在 134 BPM 下真手弹录 4 小节平行滑移和弦（`Ebmaj9 → Dbmaj9 → Cm11 → Bbm11`），刻意在每小节第 1 拍用拇指到小指快速琶音滚奏；轻度量化至 `45%` 并叠入 Serum 2 Multisample 纹理。"
+          },
+          {
+            "title": "Melodyne 情绪音高重塑（保留人类呼吸瑕疵）",
+            "detail": "找一段含呼吸或独白质感的人声清唱（或自己用手机随口录一句带情绪的话），用 `Celemony Melodyne` 把音符中心移入 `Eb 大调五声音阶（Eb-F-G-Bb-C）`，**切记把 Pitch Modulation/Drift 保留在 50% 左右**，留住脆弱颤音。"
+          },
+          {
+            "title": "Ableton Simpler Slice 模式（Transient / Manual 手工切片）",
+            "detail": "把修好的人声导出并拖入 `Simpler`，切至 **`Slice` 模式（Playback: Mono, Trigger: Gate）**。先用 `Transient` 自动找瞬态，再切换 `Manual` 微调出 8 个最有情感张力的音节与换气声（Slice 1–8）映射到你的钢琴键盘 `C1–G1`！"
+          },
+          {
+            "title": "用钢琴手即兴“弹”出人声旋律 + 16 分微延迟 Swing",
+            "detail": "把这 8 枚人声切片当成钢琴键！在循环播放的和弦上方即兴敲出 `步进 1、3、6、8、10、14、15` 的重复Hook，载入 `MPC 16 Swing-60.agr` 并将人声切片轨 Track Delay 微推 `+14ms`，立刻长出醉人摇摆。"
+          },
+          {
+            "title": "等响度校准 + Supermassive 情绪潮汐与侧链",
+            "detail": "遵循《电子音乐创作法》CH1 铁律：把监听旋钮拧到**极小音量（仅刚刚听清）**校准各轨平衡，确认人声切片清晰浮在电钢上方；随后挂上 Pro-Q 3（电钢 `2.4kHz` 动态侧链让位给人声）并自动化推高 `ValhallaSupermassive` 营造 Bar 7–8 情感淹没感。"
+          }
+        ],
+        "mix_tip": "联动《电子音乐创作法》CH1 01–07（等响度曲线与前级模拟染色）：为什么业余作品在小音量下“人声消失、只剩刺耳镲片”或“一开大声就刺耳”？因为违背了 Fletcher-Munson 曲线！每次混音最后 3 分钟，请把主音量推低至几乎耳语级别（-25dB 监听）：此时如果依然能清楚听见 Kick 轮廓、Rhodes 温暖中频以及 Simpler 人声碎片的情绪表情，这首歌在手机外放与夜店巨炮音响上都会同样高级。"
+      },
+      "ab_experiments": [
+        {
+          "name": "实验 A｜频谱拥挤打架 vs CH1 等响度让位透明度",
+          "state_a": "关闭 Rhodes 150Hz 高通 & 2.4kHz 动态让位（电钢与人声抢同一频段）",
+          "state_b": "150Hz 高通 + 2.4kHz 动态凹槽 -2.5dB + 独立 Glide Sub",
+          "listen_for": "把监听调到极小音量切换 A/B：A 状态电钢浑浊且压碎人声存在感；B 状态人声呼吸感瞬间跃出屏幕，和声像丝绒一样在背后精准托底。"
+        },
+        {
+          "name": "实验 B｜机械网格硬切 vs Fred 微延迟 Swing 灵魂律动",
+          "state_a": "人声切片与鼓组 100% 对齐网格（0ms 偏移 + 关 Swing + 关侧链）",
+          "state_b": "MPC Swing-60 + 人声切片 +14ms 微延迟 + Kick 侧链呼吸",
+          "listen_for": "体会 B 状态第 3、6、14 步进人声切分与 Snare(+10ms) 之间那种“欲语还休”的律动推拉感——这就是机械采样与 Fred again.. 活体情绪的分水岭。"
+        }
+      ],
+      "skill_axes": [
+        {
+          "name": "爵士和弦 Voicing",
+          "prev_score": 73,
+          "curr_score": 78
+        },
+        {
+          "name": "声部导进与重配",
+          "prev_score": 67,
+          "curr_score": 74
+        },
+        {
+          "name": "Serum 2 / 合成设计",
+          "prev_score": 61,
+          "curr_score": 67
+        },
+        {
+          "name": "Ableton 律动与编曲",
+          "prev_score": 59,
+          "curr_score": 66
+        },
+        {
+          "name": "情绪采样与人声切片",
+          "prev_score": 40,
+          "curr_score": 53
+        },
+        {
+          "name": "低频与空间混音",
+          "prev_score": 52,
+          "curr_score": 59
+        }
+      ],
+      "practice_blocks": [
+        {
+          "duration": "15 分钟",
+          "stage": "阶段 1｜Constant Structure 平行滑移四调练",
+          "task": "脱离 DAW，先练熟 `Ebmaj9→Dbmaj9→Cm11→Bbm11`，再按五度圈顺移到 Ab、F、C 调，体会“固定手型平移”带来的即时 Neo-Soul 灵感。"
+        },
+        {
+          "duration": "20 分钟",
+          "stage": "阶段 2｜Rhodes × Serum 2 叠层与 CH1 让位",
+          "task": "将 Rhodes Anthology 与 Serum 2 Multisample 纹理叠层，接入 BABY Audio TAIP 模拟染色与 Pro-Q 3 `2.4kHz` 动态让位，做极小音量等响度校准。"
+        },
+        {
+          "duration": "25 分钟",
+          "stage": "阶段 3｜Melodyne + Simpler Slice 人声情绪装配",
+          "task": "用 Melodyne 轻修一段人声碎片（保留 50% 颤音），丢进 Simpler Slice 模式配合 134 BPM Swing-60 与 `+14ms` 微延迟弹录 8 小节能量弧，完成实验 A/B 对比。"
+        },
+        {
+          "duration": "15 分钟",
+          "stage": "阶段 4｜模块一综合原创毕业动机",
+          "task": "自选手机里的一段真实对话/环境语音，结合模块一任意一种 Voicing（Rootless / Drop 2 / Quartal / Constant Structure），创作 1 条完全属于你的 8 小节情绪短曲并导出 WAV。"
+        }
+      ],
+      "practice": {
+        "checklist": [
+          "能脱离乐谱用 Robert Glasper 式固定手型流畅弹奏 `Ebmaj9 → Dbmaj9 → Cm11 → Bbm11` 并移调至 Ab/C 调",
+          "已完成 Rhodes Anthology 与 Serum 2（Multisample/Sample 引擎）混合叠层，保存预设 `05_Glasper_Rhodes_Air`",
+          "已用 Melodyne 将人声碎片对齐 Eb 大调五声音阶并保留 50% 自然音高漂移，导入 `Ableton Simpler (Slice + Gate)`",
+          "已在 134 BPM 工程中配置 `MPC 16 Swing-60` 与人声切片 `+14ms` 微延迟，并完成「实验 B」律动对比",
+          "已实战演练《电子音乐创作法》CH1 等响度小音量校准，完成 Pro-Q 3 `2.4kHz` 动态让位与「实验 A」听觉对比",
+          "已导出今日 Fred again.. 风格人声切片 Demo 与模块一综合自创动机 WAV 归档"
+        ],
+        "quiz": "当我们在 `Ebmaj9 → Dbmaj9 → Cm11 → Bbm11` 进行中反复叠加人声切片时，为什么不直接把人声推子拉高 +6dB 来突出情绪，而是把监听拧到极小音量并在 Rhodes 电钢的 `2.4kHz` 处切出 -2.5dB 动态凹槽？",
+        "quiz_hint": "根据《电子音乐创作法》CH1 的**等响度曲线（Fletcher-Munson）与声音存在感原则**，2–4kHz 是人耳听觉最敏感的聚焦区。直接把人声推大 +6dB 只会让总轨峰值过载且刺耳；而一旦用动态 EQ 为人声在 `2.4kHz` 清出专属空间，电钢与人声的频谱遮蔽立刻解除，人声不需要更大声压就能自然浮现到听众眼前，同时在极小音量下依然保持惊人的清晰度与立体感。",
+        "next_preview": "【Day 06｜模块二开启：三全音替代（Tritone Sub bII7→I）下行低音线 × 低徊正弦波 Sub Bass】恭喜你通关第一模块「和声重构 × 合成器底层物理」！明天起我们将全面接管电子音乐最致命的武器——低频统治力（Low End）：学习如何用爵士 bII7 三全音替代写出诱人的半音下行低音线，并深入《合成器音乐创作法》PART 2 技法 34–36，在 Bb Minor (130 BPM) 捏出贯穿胸腔的纯净正弦 Sub 与奇次谐波染色！"
+      },
+      "_source_file": "2026-12-03-lesson.json"
+    },
     {
       "meta": {
         "local_date": "2026-12-02",
@@ -2304,7 +2885,7 @@ window.STUDIO_DATA = {
   ],
   "curriculum": {
     "version": "1.0",
-    "current_lesson_index": 4,
+    "current_lesson_index": 5,
     "completed_lessons": [
       {
         "id": "D01",
@@ -2325,6 +2906,11 @@ window.STUDIO_DATA = {
         "id": "D04",
         "date": "2026-12-02",
         "title": "Quartal Voicing（四度叠置和弦）× EG 音高打击感与 House 经典 Stab"
+      },
+      {
+        "id": "D05",
+        "date": "2026-12-03",
+        "title": "Neo-Soul / Robert Glasper 平行和弦滑移与人声采样情绪切片（Fred again.. 核心课）"
       }
     ],
     "modules": [
@@ -2638,50 +3224,50 @@ window.STUDIO_DATA = {
   },
   "tracker": {
     "version": "1.0",
-    "last_updated": "2026-12-02",
-    "total_days_completed": 4,
+    "last_updated": "2026-12-03",
+    "total_days_completed": 5,
     "skill_axes": [
       {
         "id": "jazz_voicing",
         "name": "爵士和弦 Voicing",
-        "prev_score": 66,
-        "curr_score": 73,
-        "note": "掌握 McCoy Tyner / Bill Evans《So What》4-4-4-3 四度叠置与纯四度平行抓手（Gm11-Am11-Cm11-Dm11）"
+        "prev_score": 73,
+        "curr_score": 78,
+        "note": "掌握 Robert Glasper Constant Structure 固定结构平行滑移与 maj9/m11 悬浮循环（Ebmaj9-Dbmaj9-Cm11-Bbm11）"
       },
       {
         "id": "voice_leading",
         "name": "声部导进与重配",
-        "prev_score": 61,
-        "curr_score": 67,
-        "note": "打通 G Dorian 四度平行平移（Quartal Planing）与 E5→Eb5 模态色彩折返"
+        "prev_score": 67,
+        "curr_score": 74,
+        "note": "突破古典功能解决束缚，运用模态平行移动（Planing）与 bVIImaj9 / v11 无解决悬停循环"
       },
       {
         "id": "synth_design",
         "name": "Serum 2 / 合成设计",
-        "prev_score": 52,
-        "curr_score": 61,
-        "note": "掌握《合成器音乐创作法》技法 20–25：18ms Pitch Env 敲击瞬态 + OSC A→B 16% FM + Roland JUNO-106 Chorus 叠层"
+        "prev_score": 61,
+        "curr_score": 67,
+        "note": "打通 Rhodes Anthology 与 Serum 2 Multisample/Sample 空气纹理叠层 + BABY Audio TAIP 模拟磁带染色"
       },
       {
         "id": "ableton_groove",
         "name": "Ableton 律动与编曲",
-        "prev_score": 51,
-        "curr_score": 59,
-        "note": "完成 130 BPM Deep House/UKG 切分律动，掌握 Resampling 进 Simpler Slice Gate 演奏"
+        "prev_score": 59,
+        "curr_score": 66,
+        "note": "完成 134 BPM MPC 16 Swing-60 与 +14ms 人声切片微延迟，构建 Fred again.. 8 小节能量弧"
       },
       {
         "id": "vocal_sampling",
         "name": "情绪采样与人声切片",
-        "prev_score": 34,
-        "curr_score": 40,
-        "note": "学会把含混响和弦重采样进 Simpler 做硬件式 Gate 截断与 Bar 8 倒放 Swell"
+        "prev_score": 40,
+        "curr_score": 53,
+        "note": "核心突破：Celemony Melodyne 保留 50% 颤音调音 + Simpler Slice (Transient/Manual) 手工情绪切分演奏"
       },
       {
         "id": "mix_space",
         "name": "低频与空间混音",
-        "prev_score": 45,
-        "curr_score": 52,
-        "note": "利用 Simpler 音频截断消除混响尾音堆积 + 135Hz HPF 与 Kick(G1)/Sub 错拍互补"
+        "prev_score": 52,
+        "curr_score": 59,
+        "note": "落地《电子音乐创作法》CH1 01–07：极小音量等响度校准、Pro-Q 3 2.4kHz 动态让位与 Supermassive 空间纵深"
       }
     ],
     "mastered_voicings": [
@@ -2699,14 +3285,20 @@ window.STUDIO_DATA = {
       "Gm11 (So What Quartal: G3-C4-F4 | RH: Bb4-D5)",
       "Am11 (Dorian Quartal: A3-D4-G4 | RH: C5-E5)",
       "Cm11 (Pure Quartal: G3-C4-F4 | RH: Bb4-Eb5)",
-      "Dm11 (Pure Quartal: A3-D4-G4 | RH: C5-F5)"
+      "Dm11 (Pure Quartal: A3-D4-G4 | RH: C5-F5)",
+      "Ebmaj9 (Constant Structure: G3-Bb3-D4-F4 | RH: Bb4-D5-F5)",
+      "Dbmaj9 (Parallel Planing: F3-Ab3-C4-Eb4 | RH: Ab4-C5-Eb5)",
+      "Cm11 (Glasper m11: Eb3-G3-Bb3-D4 | RH: F4-Bb4-D5)",
+      "Bbm11 (Parallel m11: Db3-F3-Ab3-C4 | RH: Eb4-Ab4-C5)"
     ],
     "built_synth_patches": [
       "01_Fred_Warm_JazzPad (Serum 2)",
       "01_Pure_Mono_Glide_Sub (Serum 2)",
       "02_Fred_Breathing_Drop2 (Serum 2)",
       "03_Fred_Tape_Shell_Pad (Serum 2)",
-      "04_Quartal_FM_Stab (Serum 2 + JUNO-106)"
+      "04_Quartal_FM_Stab (Serum 2 + JUNO-106)",
+      "05_Glasper_Rhodes_Air (Rhodes + Serum 2 Multisample)",
+      "05_Glide_Tape_Sub (Serum 2)"
     ],
     "history": [
       {
@@ -2731,6 +3323,11 @@ window.STUDIO_DATA = {
         "date": "2026-12-02",
         "day_code": "D04",
         "title": "Quartal Voicing（四度叠置和弦）× EG 音高打击感与 House 经典 Stab"
+      },
+      {
+        "date": "2026-12-03",
+        "day_code": "D05",
+        "title": "Neo-Soul / Robert Glasper 平行和弦滑移与人声采样情绪切片（Fred again.. 核心课）"
       }
     ]
   },

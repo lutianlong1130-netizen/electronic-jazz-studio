@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "current_lesson_index": 4,
+  "current_lesson_index": 5,
   "completed_lessons": [
     {
       "id": "D01",
@@ -21,6 +21,11 @@
       "id": "D04",
       "date": "2026-12-02",
       "title": "Quartal Voicing（四度叠置和弦）× EG 音高打击感与 House 经典 Stab"
+    },
+    {
+      "id": "D05",
+      "date": "2026-12-03",
+      "title": "Neo-Soul / Robert Glasper 平行和弦滑移与人声采样情绪切片（Fred again.. 核心课）"
     }
   ],
   "modules": [
